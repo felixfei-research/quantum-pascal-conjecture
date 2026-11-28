@@ -9,10 +9,6 @@
 
 Felix Dongting Fei: Conceptualization; Methodology; Validation; Supervision; Project administration; Writing – review & editing. Fei selected the open problem, defined the research objectives and strategy, directed the investigation and formal verification, set the verification criteria, reviewed the results, and integrated and revised the manuscript. Chenxi Shan: Validation; Writing – review & editing. Shan critically assessed the mathematical arguments and research findings and contributed to substantive review and revision of the manuscript.
 
-## AI disclosure
-
-Felix Dongting Fei used OpenAI ChatGPT (GPT-6 Astra Pro) for literature analysis and proof development and checking, and Codex (GPT-6.2 Astra) for Lean formalization. Both authors critically reviewed the mathematical arguments and manuscript. During the preparation of this work, Felix Dongting Fei used OpenAI ChatGPT to assist with drafting, organization and refinement of the manuscript. After using this tool, the authors reviewed and edited the content as needed and take full responsibility for the content of the published article.
-
 ## Reproduction
 
 Install Lean via elan. The toolchain is pinned in `lean/lean-toolchain` and dependency commits in `lean/lake-manifest.json`. Run in a fresh checkout:

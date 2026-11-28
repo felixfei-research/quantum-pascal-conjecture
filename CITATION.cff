@@ -3,7 +3,7 @@ message: "Please cite the preprint when using these materials."
 type: software
 title: "A machine-verified proof of the quantum Pascal conjecture via Euclidean descent"
 version: "1.0.0"
-repository-code: "https://github.com/ff-fdt/quantum-pascal-conjecture"
+repository-code: "https://github.com/felixfei-research/quantum-pascal-conjecture"
 authors:
   - family-names: "Fei"
     given-names: "Felix Dongting"
