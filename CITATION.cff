@@ -13,6 +13,8 @@ authors:
     orcid: "https://orcid.org/0009-0008-7893-8505"
 preferred-citation:
   type: unpublished
+  doi: "10.5281/zenodo.24681495"
+  url: "https://zenodo.org/records/24681495"
   title: "A machine-verified proof of the quantum Pascal conjecture via Euclidean descent"
   year: 2026
   authors:
