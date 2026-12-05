@@ -1,5 +1,10 @@
 # A machine-verified proof of the quantum Pascal conjecture via Euclidean descent
 
+## 2026-12-05: Synchronize universal two-body CLR
+
+[New sharp bounds, exact verification, and common-source interfaces](research/2026-12-05/clr-sharp-closure/README.md). CLR now has the original two-body bound for every particle number and every one-body dimension, and all reduction orders through seventeen particles or holes. The new central proof uses an independent bootstrap followed by the complete joint Hessian; all eleven rational matrix certificates passed two different exact assemblies. General all-order CLR and general Yang remain open. This research update preserves the quantum Pascal release and its author attribution, with no new Lean declaration or build claim.
+
+
 ## 2026-12-05: Synchronize the fixed-degree RDM generator
 
 [Yang b8709e7](https://github.com/felixfei-research/yang-conjecture/tree/b8709e722c1b58ef3b9123f2c186965d329abe3f/2026-12-05/common-fock-gram). The fixed-degree interface now expresses the same cosine as an exact positive generating function of all cross-RDM traces, with both Jacobi spectra obtained from the inherited CAR/B/H transform. Two exact replay entries cover the full-Fock effect and this parameter identity, preserving the original sources. This is a research interface, with no new sharp Yang domain or Lean declaration.
