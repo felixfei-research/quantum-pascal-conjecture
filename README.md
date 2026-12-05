@@ -37,7 +37,7 @@ Original code and Lean sources: [Apache-2.0](LICENSE). Preprint and accompanying
 
 ## Related research
 
-[Yang proof inheritance](research/2026-12-05/yang-proof-inheritance/README.md) records the larger unbounded-degree sharp region and the one-core theorem with a completely unrestricted partner. The original quantum Pascal theorem, Lean release, and author attribution remain intact.
+[Yang proof inheritance](research/2026-12-05/yang-proof-inheritance/README.md) records the larger unbounded-degree sharp region, the free-partner core theorem, and the complete one-sided algebra of even-occupied two- and four-dimensional blocks with an unrestricted partner. The new proof implements the Rains antisymmetric effect, Roos subset convolution, and an all-parameter concavity budget. It also incorporates the latest CLR source review. The original quantum Pascal theorem, Lean release, and author attribution remain intact.
 
 [Yang parametric proof update](research/2026-12-05/yang-parametric-proof/README.md) records the all-even-dimension sharp bound for degrees 10 and 12, its CLR interface, and the remaining cross-degree positivity problem. The released quantum Pascal proof and its attribution are unchanged.
 

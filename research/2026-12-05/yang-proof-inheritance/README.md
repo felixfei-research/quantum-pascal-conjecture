@@ -1,5 +1,19 @@
 # Yang 全次数锐预算的研究同步
 
+## 后续：Rains 与 Roos 闭合整个单侧偶块代数
+
+[Yang 后续证明包](https://github.com/felixfei-research/yang-conjecture/tree/d1928b0827d1df9ed2bfb447fd642f614eecde6a/2026-12-05/proof-inheritance) 现已证明：第一输入在固定二维／四维正交分块中逐块偶占据、第二输入完全自由时，任意维数与任意正偶混合次数均保持 Yang 原锐常数。块数、相干扇区数、各分支复系数及跨块纠缠均无额外限制。
+
+这提供了一条可直接调用的完整终端规则。程序按第二输入的块奇偶划分正交输出；同源排空并删除奇二维平面；将全部奇四维块作为一个核心，用 Rains 的实际反对称效应控制任意纠缠奇通道，再由 Roos 任意子集函数卷积汇总。有限积的对数凹性和统一奇偶端点证明原锐支付，最后用完整 HS 收缩接回外围与全部剖面。所有常数均明确，不留下待逐次数验证的容量条件。
+
+在到达这一更强定理之前完成的任意配对分支、仿射指数族、simplex 族与任意环境最大单占据族均保留，包括其独立显式余价。新纯符号及实际复外积核验由根线程和协作线程交叉执行；文献、已有通用 PPT 张量工具、旧 HS 压缩和本轮具体整合分别归属。
+
+三仓后续刷新至99个分支头。CLR 的新增 [ff418318](https://github.com/felixfei-research/carlen-lieb-reuvers/tree/ff4183181503ca9fa78e4d2f60cc8e256cf74fa0/research/2026-12-05/joint-positivity) 及62份文件在 CLR 累计分支完整继承；父 Hessian 与删除费用保持其驻点／局部最大资格。Quantum Pascal 的正式主定理、Lean 发布基准及 Felix Dongting Fei、Chenxi Shan 的作者信息保持。上述新终端规则是研究接口扩充，没有新增 Lean 定理或构建声明。
+
+一般第一输入尚未证明可归约到逐块偶占据结构，一般 Yang 及一般 CLR 仍未由本包闭合。
+
+## 首次同步记录
+
 2026-12-05。接续 `2530f41df1d8e859f046a9af529fc1dc36ca546e`；Quantum Pascal 的正式数学与 Lean 发布基准仍为 `f2bb5e28325d272d37b88f7389f7b967423f6409`。本记录同步 [Yang 702a009 的新证明包](https://github.com/felixfei-research/yang-conjecture/tree/702a009169855159520f1f02324db5691a352315/2026-12-05/proof-inheritance)。
 
 ## 已完成的新增锐界
