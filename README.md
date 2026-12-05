@@ -1,5 +1,12 @@
 # A machine-verified proof of the quantum Pascal conjecture via Euclidean descent
 
+## 2026-12-05：同步全阶共同来源与结构继承
+
+接入 CLR `c3b4d1abcac5af9410e3a56f1c893b40a2d2533d` 及其完整继承的联合谱补偿 `f3a9ac1`，同步 Yang `ec470c3`。全阶原始两腿、相邻层完整张量关系、共同 Parseval、完整 Euler 投影费用与一体稳定子桥，为三仓提供保留真实来源资格的统一接口；16 个入口隔离重放通过。一般 CLR 与一般 Yang 的足额锐比较仍未完成，数值缺口与准确形式边界均不作为物理反例。Quantum Pascal 原有定理、作者归属、Lean 源树及发布保持原声明；本次没有新增 Lean 声明或构建验证主张。
+
+[同步说明与准确范围](research/2026-12-05/structural-inheritance/README.md)。
+
+
 ## 2026-12-05: Synchronize universal joint generation
 
 [Yang proofs, common-source qualifications, and exact replays](research/2026-12-05/yang-joint-generation/README.md). Two arbitrary complex two-forms admit a common unitary triangular flag, giving the original sharp Yang constant for three inputs in their common generated algebra, augmented by the induced flat form. A single tagged quadratic annihilation operator generates the complete all-order signed remainder; its color form is `2c_plus-c_minus-c_zero`.
