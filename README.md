@@ -1,5 +1,9 @@
 # A machine-verified proof of the quantum Pascal conjecture via Euclidean descent
 
+## 2026-12-05：接入全阶转移与任意包临界继承
+
+[解析身份、准确范围和来源](2026-12-05/yang-transfer/README.md)。同步 Yang `4b45553`：完整全阶目标谱与正 Newton 价格、任意复外形式的临界传递，以及平坦配对二形式的真正乘积中路。完整六列 Schur 余项与原锐常数递推比均有精确核验。一般 Yang 仍待三个切割的共同相干费用；本同步不新增参数覆盖或 Lean 声明，保留全部旧文件与贡献归属。
+
 ## 2026-12-05：接入三源临界传递与原锐正权证书
 
 [准确生成、完整路径及适用条件](research/2026-12-05/yang-three-source/README.md)。合并 `46ef860` 与 `dba530` 的完整历史，接入Yang `89246d5`、CLR `b8e098d`。任意混合次数的完整PPT临界核、Cartan包与任意偶包传递已有解析证明；p8/d24的122项正权原锐证书和完整原始交叉经过独立重放。一般三切割的原锐系数匹配尚未完成。
