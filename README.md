@@ -1,8 +1,18 @@
 # A machine-verified proof of the quantum Pascal conjecture via Euclidean descent
 
+## 2026-12-05: Synchronize signed Yang compensation and N20 CLR
+
+[Exact interfaces, independent replays, and remaining obligations](research/2026-12-05/yang-signed-global-closure/README.md). Yang now has a tagged mixed-degree linear compensation interface and a simultaneous signed edge refund that preserves both its target and its full fourth-moment cost. An actual all-degree direction also gives a uniform lower bound for the entire edge template, including arbitrary first-source covariance completions. The complete quadratic matrix-interval criterion now applies to actual five-by-five Yang outputs.
+
+The CLR source is fixed at `86a5f62`, covering all reduction orders through twenty particles or holes; its pure N20 three-body relative coefficient is `153/200`. General Yang and general all-order CLR remain open. Both earlier synchronization histories, the original quantum Pascal theorem, its authors, Lean tree and release materials are preserved; no new Lean declaration or build is claimed.
+
 ## 2026-12-05: Synchronize common-height CLR closure
 
 [Exact central inheritance and source qualifications](research/2026-12-05/clr-height-closure/README.md). CLR now covers every reduction order through eighteen particles or holes, together with the central orders for N19, N20 and N21. The same actual extremal height connects Euler equations and the joint Hessian; independent exact assemblies agree on every principal minor. Odd-central Pascal inheritance uses an already proved lower-particle gap and its actual deletion pullback. General all-order CLR and general Yang remain open. This interface update adds no Lean declaration or build claim.
+
+## 2026-12-05: Synchronize global Yang compensation
+
+[Structural theorem, exact certificates, and remaining scope](research/2026-12-05/yang-global-compensation/README.md). Yang [937f746](https://github.com/felixfei-research/yang-conjecture/tree/937f746c724b81faf0d9a340d53353313272399c/2026-12-05/global-compensation) proves an all-amplitude common-weight reduction and an all-degree simultaneous two-form algebra reduction with the original sharp constant. A full-output five-by-five certificate detects finite escape from a genuine nonpaired local maximum. Exact Euler examples isolate the higher cross-source data not determined by the latest CLR refunds. Ten replay entries and 38 payload hashes passed. General Yang and general all-order CLR remain open; this update adds no Lean declaration or build claim.
 
 ## 2026-12-05: Synchronize universal two-body CLR
 

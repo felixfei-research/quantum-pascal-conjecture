@@ -1,0 +1,67 @@
+{
+  "schema": "yang-signed-global-closure-sources-v1",
+  "date": "2026-12-05",
+  "yang": {
+    "repository": "felixfei-research/yang-conjecture",
+    "commit": "937f746c724b81faf0d9a340d53353313272399c",
+    "tree": "1ef99534948f1492f314e6cc12da0b0b52554746",
+    "requested_ancestor": "907631a6550b42ddaf7f7c188c1080c874c8721f",
+    "parallel_sync_parent": "1de06984610947efffa341f066f06f0fe4f2fc8d",
+    "parallel_sync_tree": "35f4cc577cbaa8eaab442f8acbb653cb891e5424"
+  },
+  "clr": {
+    "repository": "felixfei-research/carlen-lieb-reuvers",
+    "two_body_mother_commit": "afb589cb5e5927d609768d90751be94e98ba13e7",
+    "latest_commit": "86a5f62c21d6166f1b355edc9b68bffa438660ea",
+    "latest_tree": "453e4d07a1435a5cefae57d82d480ef89f363a23",
+    "parallel_sync_parent": "9c502bfcd5fd8da24ece0dc96048346b77664833",
+    "inspected_previous_height_commit": "9386dbfa7d8409a91ec9ef7ea46d2f59826f9828",
+    "old_research_ideas_body_preserved": true,
+    "inspected_n19_commit": "c1906b246c556ac035d5238a02fff2079d72b874",
+    "scope_snapshot": "All orders min(N,d-N)<=20; pure N20 relative k3 coefficient 153/200; general all-order CLR open"
+  },
+  "quantum_pascal": {
+    "repository": "felixfei-research/quantum-pascal-conjecture",
+    "latest_commit": "04530a67383f3ed8480a8264d1612849328286b9",
+    "latest_tree": "728496621af93c967cce03cf30d1570acf82bd8a",
+    "parallel_sync_parent": "82b3d9799910dc4a13a947b2bdefab3533259582",
+    "authors": [
+      "Felix Dongting Fei",
+      "Chenxi Shan"
+    ],
+    "new_Lean": false,
+    "unchanged_lean_tree": "6c94c64f2f78253180ea5654b8815cba4e05db0a"
+  },
+  "general_Yang_proved": false,
+  "general_all_order_CLR_proved": false,
+  "attribution": "Felix: overall signed cancellation, common-source and universal compensation objective. Inherited theorems and classical methods retain their authorship; individual new derivations and audits are recorded in the manuscripts.",
+  "dedup": [
+    {
+      "path": "https://github.com/felixfei-research/yang-conjecture/blob/937f746c724b81faf0d9a340d53353313272399c/2026-12-03/graded-correlation/%E5%88%86%E6%AC%A1%E7%9B%B8%E5%85%B3%E6%80%A7%E7%9A%84%E4%BD%8E%E7%A7%A9%E7%94%9F%E6%88%90.md",
+      "git_blob": "9fa893e33e68ab12e39bedbb29de1d1bdf746ff7"
+    },
+    {
+      "path": "https://github.com/felixfei-research/yang-conjecture/blob/937f746c724b81faf0d9a340d53353313272399c/2026-12-03/graded-correlation/%E5%88%86%E6%AC%A1Euler%E7%9A%84%E5%90%8C%E6%BA%90%E8%81%94%E5%90%88%E5%BC%8F.md",
+      "git_blob": "5edb80bc06143943edb3e718c312941f02914ac7"
+    },
+    {
+      "path": "https://github.com/felixfei-research/yang-conjecture/blob/937f746c724b81faf0d9a340d53353313272399c/2026-12-04/structural-compensation/%E4%B8%A4%E7%A7%8D%E6%9E%81%E5%8C%96%E7%9A%84%E5%85%B1%E5%90%8C%E7%94%9F%E6%88%90.md",
+      "git_blob": "0a1e2b17f4e715d9750c6e04db7a57727fa947eb"
+    },
+    {
+      "path": "2026-12-05/common-fock-gram/固定次数与共同RDM接口.md",
+      "commit": "937f746c724b81faf0d9a340d53353313272399c",
+      "git_blob": "b299e3814079eec51d669965d2e3abb1d2451af4",
+      "role": "One-body full PSD is a direct inherited spectral corollary"
+    }
+  ],
+  "verification_scope": {
+    "new_scripts": "Exact CAR, Rademacher, covariance, source-cost, and actual-output checks",
+    "large_inherited_CLR_certificates_rerun": false,
+    "Lean_build_run": false,
+    "universal_quantifiers": "Analytic manuscripts"
+  },
+  "yang_result_commit": "ed38ae7bac42f6d69f61987b54f44457f105d917",
+  "sync_repository": "felixfei-research/quantum-pascal-conjecture",
+  "preserves_original_quantum_pascal_authors": true
+}
