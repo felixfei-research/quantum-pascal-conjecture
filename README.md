@@ -1,5 +1,12 @@
 # A machine-verified proof of the quantum Pascal conjecture via Euclidean descent
 
+## 2026-12-05: Synchronize universal joint generation
+
+[Yang proofs, common-source qualifications, and exact replays](research/2026-12-05/yang-joint-generation/README.md). Two arbitrary complex two-forms admit a common unitary triangular flag, giving the original sharp Yang constant for three inputs in their common generated algebra, augmented by the induced flat form. A single tagged quadratic annihilation operator generates the complete all-order signed remainder; its color form is `2c_plus-c_minus-c_zero`.
+
+The same-source minimum-energy compression removes unnecessary full-space witness cost. Its exact twelve-orbital calibration agrees with the actual compressed Hessian and is not an additional universal sharp constraint. General Yang remains open. CLR is synchronized through `52dea348`, retaining all-order coverage for at most twenty particles or holes and the nonsharp N24 central bound `30/23`. The original quantum Pascal theorem, author attribution, Lean tree and release remain unchanged; this update adds no Lean declaration or build claim.
+
+
 ## 2026-12-05: Synchronize signed Yang compensation and N20 CLR
 
 [Exact interfaces, independent replays, and remaining obligations](research/2026-12-05/yang-signed-global-closure/README.md). Yang now has a tagged mixed-degree linear compensation interface and a simultaneous signed edge refund that preserves both its target and its full fourth-moment cost. An actual all-degree direction also gives a uniform lower bound for the entire edge template, including arbitrary first-source covariance completions. The complete quadratic matrix-interval criterion now applies to actual five-by-five Yang outputs.

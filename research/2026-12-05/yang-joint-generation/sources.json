@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-05",
+  "yang_commit": "ec470c3e7abfa1930d417a9bfc7519ce62581d5c",
+  "yang_parent": "ed38ae7bac42f6d69f61987b54f44457f105d917",
+  "clr_mathematical_head": "52dea348592ef07fde828a1ea368f2f4baf049e0",
+  "clr_parallel_sync_head": "87c2abef0ef08faf9d0c64b3776f519ecc4db95e",
+  "quantum_pascal_base": "412721313e427f1262cfa5f750c3b0a04966376e",
+  "general_yang_proved": false,
+  "general_clr_proved": false,
+  "new_quantum_pascal_lean_declarations": false,
+  "lean_rebuilt": false,
+  "inherited_large_clr_certificates_rerun": false,
+  "source": "https://github.com/felixfei-research/yang-conjecture/tree/ec470c3e7abfa1930d417a9bfc7519ce62581d5c/2026-12-05/joint-generation"
+}
