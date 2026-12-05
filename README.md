@@ -37,6 +37,8 @@ Original code and Lean sources: [Apache-2.0](LICENSE). Preprint and accompanying
 
 ## Related research
 
+[Yang structural closure](research/2026-12-05/yang-structural-closure/README.md) proves the original sharp bound for arbitrary fixed parity on two- and four-dimensional blocks, and for a free even core of dimension at most fourteen with even two- and four-dimensional outside blocks. The partner is unrestricted, with all allowed dimensions and positive even mixed degrees covered. This research update adds no Lean claim.
+
 [Yang proof inheritance](research/2026-12-05/yang-proof-inheritance/README.md) records the enlarged unrestricted-input sharp region `2qr/(q+r) >= max{6(p+1)^3/5, 20p^2}`, the free-partner core theorem, and the complete one-sided algebra of even-occupied two- and four-dimensional blocks with an unrestricted partner. The proofs retain the physical edge ratios and implement a strict Brouwer map with exact rational elimination, the Rains antisymmetric effect, Roos subset convolution, and an all-parameter concavity budget. The record also incorporates the latest CLR source review. These are research interfaces; the original quantum Pascal theorem, Lean release, and author attribution remain intact.
 
 [Yang parametric proof update](research/2026-12-05/yang-parametric-proof/README.md) records the all-even-dimension sharp bound for degrees 10 and 12, its CLR interface, and the remaining cross-degree positivity problem. The released quantum Pascal proof and its attribution are unchanged.
