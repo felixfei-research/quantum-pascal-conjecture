@@ -26,3 +26,11 @@ Seven new validation programs were executed and independently reviewed or replay
 The all-degree quantum Pascal character-order theorem is not itself an operator-positivity certificate for arbitrary Yang inputs. No new Lean theorem is asserted here. The remaining Yang problem is the sharp common payment for arbitrary coherent superpositions of block parity types. The corresponding CLR results control the compressed RDM on each qualified structural subspace; their off-diagonal blocks and general purity bound remain unresolved.
 
 All 99 visible branches of Yang, CLR, and Quantum Pascal were refreshed at 07:31:25 UTC. No new external research head appeared after the previous snapshot. Existing proofs and author attribution remain in their original records.
+
+## Further closure with unbounded local spaces
+
+[Yang afad127](https://github.com/felixfei-research/yang-conjecture/tree/afad127ea7c7b40017f15620e4488f0f9858a936/2026-12-05/block-closure) adds two structural theorems with an unrestricted independent complex partner: arbitrarily many 6D blocks with fixed local occupancy 2 or 4, together with arbitrary paired outside planes; and at least six arbitrary even-dimensional blocks with exactly two first-input particles per block. Internal directions and entanglement across all blocks are arbitrary. All stated total dimensions and allowed mixed degrees are covered. The unrestricted heterogeneous five-block case is not asserted.
+
+The first proof reduces the mixed labels to three analytic concavity endpoints and exact rational bases. The second uses active-block joint concavity, a complete positive-coefficient identity on the unbounded real quadrant, and exact polynomial budgets for three through five active blocks. Three new validators were executed by the authors, root, and independent reviewers; actual 42D, 50D, and 54D exterior products preserve nonzero interference.
+
+These results enlarge the qualified compressed RDM subspaces. General coherent changes of first-input local occupancy still need a common sharp bound. No general CLR purity result or new Lean declaration follows from this update. The original quantum Pascal proof and the attribution to Felix Dongting Fei and Chenxi Shan remain intact. All 102 visible branches were refreshed; the new global-extremal branches point to previously reviewed baselines.

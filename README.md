@@ -37,6 +37,8 @@ Original code and Lean sources: [Apache-2.0](LICENSE). Preprint and accompanying
 
 ## Related research
 
+[Yang block closure](research/2026-12-05/yang-structural-closure/README.md) extends the research interface to unbounded collections of 6D fixed 2/4-occupancy blocks and to at least six heterogeneous even-dimensional two-particle blocks. All internal directions, cross-block entanglement, and the independent partner are unrestricted within the stated domain. The formal quantum Pascal release is unchanged.
+
 [Yang structural closure](research/2026-12-05/yang-structural-closure/README.md) proves the original sharp bound for arbitrary fixed parity on two- and four-dimensional blocks, and for a free even core of dimension at most fourteen with even two- and four-dimensional outside blocks. The partner is unrestricted, with all allowed dimensions and positive even mixed degrees covered. This research update adds no Lean claim.
 
 [Yang proof inheritance](research/2026-12-05/yang-proof-inheritance/README.md) records the enlarged unrestricted-input sharp region `2qr/(q+r) >= max{6(p+1)^3/5, 20p^2}`, the free-partner core theorem, and the complete one-sided algebra of even-occupied two- and four-dimensional blocks with an unrestricted partner. The proofs retain the physical edge ratios and implement a strict Brouwer map with exact rational elimination, the Rains antisymmetric effect, Roos subset convolution, and an all-parameter concavity budget. The record also incorporates the latest CLR source review. These are research interfaces; the original quantum Pascal theorem, Lean release, and author attribution remain intact.
