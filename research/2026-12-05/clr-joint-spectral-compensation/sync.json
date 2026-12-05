@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-05",
+  "clr_commit": "f3a9ac177cb8fa74582711658b8e7b39703379a1",
+  "clr_tree": "48c156a16ca8404af82738d14220988101985eca",
+  "ordinary_all_orders": "min(N,d-N)<=22",
+  "pure_structural_all_orders": "G13, every N",
+  "general_CLR_proved": false,
+  "general_Yang_proved": false,
+  "new_Lean_declarations": false,
+  "new_Lean_build_executed": false,
+  "parent_commit": "04530a67383f3ed8480a8264d1612849328286b9",
+  "yang_math_baseline": "1de06984610947efffa341f066f06f0fe4f2fc8d"
+}

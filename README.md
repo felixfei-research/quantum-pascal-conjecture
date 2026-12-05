@@ -1,11 +1,21 @@
 # A machine-verified proof of the quantum Pascal conjecture via Euclidean descent
 
+## 2026-12-05：接入三源临界传递与原锐正权证书
+
+[准确生成、完整路径及适用条件](research/2026-12-05/yang-three-source/README.md)。合并 `46ef860` 与 `dba530` 的完整历史，接入Yang `89246d5`、CLR `b8e098d`。任意混合次数的完整PPT临界核、Cartan包与任意偶包传递已有解析证明；p8/d24的122项正权原锐证书和完整原始交叉经过独立重放。一般三切割的原锐系数匹配尚未完成。
+
+CLR最新全阶原始张量继承及N22、联合谱成果全部保留使用资格。Quantum Pascal现有定理和原作者归属不变；这次没有新增Lean声明或重跑Lean构建。
+
 ## 2026-12-05：同步全阶共同来源与结构继承
 
 接入 CLR `c3b4d1abcac5af9410e3a56f1c893b40a2d2533d` 及其完整继承的联合谱补偿 `f3a9ac1`，同步 Yang `ec470c3`。全阶原始两腿、相邻层完整张量关系、共同 Parseval、完整 Euler 投影费用与一体稳定子桥，为三仓提供保留真实来源资格的统一接口；16 个入口隔离重放通过。一般 CLR 与一般 Yang 的足额锐比较仍未完成，数值缺口与准确形式边界均不作为物理反例。Quantum Pascal 原有定理、作者归属、Lean 源树及发布保持原声明；本次没有新增 Lean 声明或构建验证主张。
 
 [同步说明与准确范围](research/2026-12-05/structural-inheritance/README.md)。
 
+
+## 2026-12-05: Synchronize CLR spectral compensation
+
+[Sharp scope, exact Pascal inheritance, and source qualifications](research/2026-12-05/clr-joint-spectral-compensation/README.md). CLR now covers all orders through 22 particles or holes, while pure G13 states have a separate all-N result. New shared spectral credits and full-form Gaussian interfaces have exact proofs and raw-CAR checks. A complete N105 diagnostic still leaves a low-region gap; general CLR and Yang remain open. This update preserves the Quantum Pascal proof and attribution, with no new Lean declaration or build claim.
 
 ## 2026-12-05: Synchronize universal joint generation
 
@@ -97,3 +107,4 @@ Original code and Lean sources: [Apache-2.0](LICENSE). Preprint and accompanying
 ## Joint occupancy and common-source Fock constraints
 
 [Joint extremal rigidity](research/2026-12-05/yang-joint-rigidity/README.md) synchronizes coherent sums of occupancy spaces, exact common-source Fock resonances, and all-parameter boundaries for positive projection covers and isotropic Casimir traces. The original Yang bound is proved on the stated joint structural domains; the general conjecture remains open. This is a research interface and adds no Lean declaration or new build claim. The released quantum Pascal theorem and attribution to Felix Dongting Fei and Chenxi Shan are preserved.
+
