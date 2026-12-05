@@ -1,5 +1,10 @@
 # A machine-verified proof of the quantum Pascal conjecture via Euclidean descent
 
+## 2026-12-05: Synchronize global Yang compensation
+
+[Structural theorem, exact certificates, and remaining scope](research/2026-12-05/yang-global-compensation/README.md). Yang [937f746](https://github.com/felixfei-research/yang-conjecture/tree/937f746c724b81faf0d9a340d53353313272399c/2026-12-05/global-compensation) proves an all-amplitude common-weight reduction and an all-degree simultaneous two-form algebra reduction with the original sharp constant. A full-output five-by-five certificate detects finite escape from a genuine nonpaired local maximum. Exact Euler examples isolate the higher cross-source data not determined by the latest CLR refunds. Ten replay entries and 38 payload hashes passed. General Yang and general all-order CLR remain open; this update adds no Lean declaration or build claim.
+
+
 ## 2026-12-05: Synchronize universal two-body CLR
 
 [New sharp bounds, exact verification, and common-source interfaces](research/2026-12-05/clr-sharp-closure/README.md). CLR now has the original two-body bound for every particle number and every one-body dimension, and all reduction orders through seventeen particles or holes. The new central proof uses an independent bootstrap followed by the complete joint Hessian; all eleven rational matrix certificates passed two different exact assemblies. General all-order CLR and general Yang remain open. This research update preserves the quantum Pascal release and its author attribution, with no new Lean declaration or build claim.

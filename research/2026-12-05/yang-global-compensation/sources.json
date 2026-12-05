@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-05",
+  "yang_commit": "937f746c724b81faf0d9a340d53353313272399c",
+  "yang_parent": "fec3af4666f0ac0449167805e27cafba9379dd62",
+  "yang_requested_base": "907631a6550b42ddaf7f7c188c1080c874c8721f",
+  "yang_package": "2026-12-05/global-compensation",
+  "clr_commit": "afb589cb5e5927d609768d90751be94e98ba13e7",
+  "quantum_pascal_commit": "be3461da640d6bd30f5346015dd2e829f8f28c20",
+  "yang_replay": {
+    "entries": 10,
+    "payloads": 38,
+    "all_frozen_receipts_match": true
+  },
+  "general_Yang_proved": false,
+  "general_all_order_CLR_proved": false,
+  "new_Lean_declarations": false,
+  "documentation_only": true
+}
