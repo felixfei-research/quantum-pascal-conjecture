@@ -68,3 +68,8 @@ All original theorem attribution remains unchanged. The new Yang positive envelo
 The proof implements Bravyi's common Majorana operator and a global cosine effect. Ordinary partial transpose converts every physical difference-charge block into subset kernels of two fixed 2-by-2 matrices; one congruence calculation and the actual product spectrum prove positivity for all dimensions. Independent exact replays reconstruct the exterior signs, common-output interference, and the Gaussian contact. This is a single global effect, not a tensor power of local partially transposed caps.
 
 The theorem does not yet give the original fixed-degree `Y(k,l,h)`. Its two shared-source Gram defects retain the precise remaining difference. Existing quantum Pascal character-order positivity does not automatically prove that operator statement. The published theorem, authors Felix Dongting Fei and Chenxi Shan, and the Lean release remain unchanged, and no new formal verification is claimed.
+
+## 2026-12-05: Synchronize the fixed-degree RDM generator
+
+[Yang b8709e7](https://github.com/felixfei-research/yang-conjecture/tree/b8709e722c1b58ef3b9123f2c186965d329abe3f/2026-12-05/common-fock-gram). The fixed-degree interface now expresses the same cosine as an exact positive generating function of all cross-RDM traces, with both Jacobi spectra obtained from the inherited CAR/B/H transform. Two exact replay entries cover the full-Fock effect and this parameter identity, preserving the original sources. This is a research interface, with no new sharp Yang domain or Lean declaration.
+

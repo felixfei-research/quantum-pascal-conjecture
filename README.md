@@ -1,5 +1,9 @@
 # A machine-verified proof of the quantum Pascal conjecture via Euclidean descent
 
+## 2026-12-05: Synchronize the fixed-degree RDM generator
+
+[Yang b8709e7](https://github.com/felixfei-research/yang-conjecture/tree/b8709e722c1b58ef3b9123f2c186965d329abe3f/2026-12-05/common-fock-gram). The fixed-degree interface now expresses the same cosine as an exact positive generating function of all cross-RDM traces, with both Jacobi spectra obtained from the inherited CAR/B/H transform. Two exact replay entries cover the full-Fock effect and this parameter identity, preserving the original sources. This is a research interface, with no new sharp Yang domain or Lean declaration.
+
 ## 2026-12-05: Synchronize the full even-Fock effect
 
 [Common operator and exact scope](research/2026-12-05/yang-structural-closure/README.md). Yang proves the exact complete even-Fock multiplication constant `(4/3)^(d/2)` in all even dimensions, retaining arbitrary complex coherence. A global Majorana cosine and an exact 2-by-2 congruence prove positivity; independent exterior-basis replays verify all physical signs. The fixed-degree Yang constant remains unresolved in general. No additional quantum Pascal operator theorem or Lean declaration is claimed.
