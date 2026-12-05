@@ -34,3 +34,7 @@ Felix Dongting Fei: Conceptualization; Methodology; Validation; Supervision; Pro
 ## Licenses
 
 Original code and Lean sources: [Apache-2.0](LICENSE). Preprint and accompanying paper PDFs: [CC BY-NC-ND 4.0](LICENSE-paper.txt). Upstream dependencies retain their own licenses.
+
+## Related research
+
+[Yang parametric proof update](research/2026-12-05/yang-parametric-proof/README.md) records the all-even-dimension sharp bound for degrees 10 and 12, its CLR interface, and the remaining cross-degree positivity problem. The released quantum Pascal proof and its attribution are unchanged.
