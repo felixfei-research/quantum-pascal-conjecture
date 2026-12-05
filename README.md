@@ -37,6 +37,8 @@ Original code and Lean sources: [Apache-2.0](LICENSE). Preprint and accompanying
 
 ## Related research
 
+[Yang coherent six-block closure](research/2026-12-05/yang-structural-closure/README.md) now allows arbitrary coherent local 2/4 occupancies in any number of six-dimensional blocks, arbitrary paired outside planes, and a completely free independent complex partner. An exact seven-block positive-envelope base and twenty all-parameter polynomial certificates prove the original Yang constant throughout this domain. The new result gives a full compressed RDM bound and preserves the latest global-extrema research history; it adds no Lean claim.
+
 [Yang block closure](research/2026-12-05/yang-structural-closure/README.md) extends the research interface to unbounded collections of 6D fixed 2/4-occupancy blocks and to at least six heterogeneous even-dimensional two-particle blocks. All internal directions, cross-block entanglement, and the independent partner are unrestricted within the stated domain. The formal quantum Pascal release is unchanged.
 
 [Yang structural closure](research/2026-12-05/yang-structural-closure/README.md) proves the original sharp bound for arbitrary fixed parity on two- and four-dimensional blocks, and for a free even core of dimension at most fourteen with even two- and four-dimensional outside blocks. The partner is unrestricted, with all allowed dimensions and positive even mixed degrees covered. This research update adds no Lean claim.
