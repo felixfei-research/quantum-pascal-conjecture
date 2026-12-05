@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-05",
+  "timezone": "Europe/London",
+  "status": "PASS",
+  "base_commit": "3b0c59745c116852ebb92a586dd277c655e1586c",
+  "sources": [
+    {
+      "repository": "felixfei-research/yang-conjecture",
+      "commit": "e38202b6a5aa3511d18d31d9ab2c12df629f51db",
+      "path": "2026-12-05/global-extrema",
+      "pr": 7
+    },
+    {
+      "repository": "felixfei-research/carlen-lieb-reuvers",
+      "commit": "d40192de157db4b3397cf039be6aed2473359e42",
+      "path": "research/2026-12-05/yang-global-extrema",
+      "pr": 8
+    }
+  ],
+  "scope": "Research synchronization only. Original rational character-order theorem, authorship and Lean release preserved.",
+  "lean_changes": [],
+  "lean_rebuild_performed": false,
+  "general_yang_status": "OPEN",
+  "general_clr_status": "OPEN",
+  "verification": "Yang full 18-entry exact replay passed; CLR exact spectrum replay and byte-identical mirrors passed. No new Quantum Pascal theorem is asserted."
+}

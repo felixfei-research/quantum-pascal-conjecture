@@ -45,3 +45,4 @@ Original code and Lean sources: [Apache-2.0](LICENSE). Preprint and accompanying
 
 [Yang parametric proof update](research/2026-12-05/yang-parametric-proof/README.md) records the all-even-dimension sharp bound for degrees 10 and 12, its CLR interface, and the remaining cross-degree positivity problem. The released quantum Pascal proof and its attribution are unchanged.
 
+[Yang global extrema](research/2026-12-05/yang-global-extrema/README.md) proves strict bounds for fixed single occupancy with arbitrary module dimensions and an unrestricted partner, together with complete reduced spectra, low-rank extremal exclusions, and an exact obstruction to the full single-layer PPT relaxation. General Yang and CLR remain open; this research synchronization adds no Lean claim.
