@@ -1,5 +1,9 @@
 # A machine-verified proof of the quantum Pascal conjecture via Euclidean descent
 
+## 2026-12-05: Synchronize CLR spectral compensation
+
+[Sharp scope, exact Pascal inheritance, and source qualifications](research/2026-12-05/clr-joint-spectral-compensation/README.md). CLR now covers all orders through 22 particles or holes, while pure G13 states have a separate all-N result. New shared spectral credits and full-form Gaussian interfaces have exact proofs and raw-CAR checks. A complete N105 diagnostic still leaves a low-region gap; general CLR and Yang remain open. This update preserves the Quantum Pascal proof and attribution, with no new Lean declaration or build claim.
+
 ## 2026-12-05: Synchronize common-height CLR closure
 
 [Exact central inheritance and source qualifications](research/2026-12-05/clr-height-closure/README.md). CLR now covers every reduction order through eighteen particles or holes, together with the central orders for N19, N20 and N21. The same actual extremal height connects Euler equations and the joint Hessian; independent exact assemblies agree on every principal minor. Odd-central Pascal inheritance uses an already proved lower-particle gap and its actual deletion pullback. General all-order CLR and general Yang remain open. This interface update adds no Lean declaration or build claim.
