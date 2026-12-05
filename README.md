@@ -1,5 +1,9 @@
 # A machine-verified proof of the quantum Pascal conjecture via Euclidean descent
 
+## 2026-12-05: Synchronize the full even-Fock effect
+
+[Common operator and exact scope](research/2026-12-05/yang-structural-closure/README.md). Yang proves the exact complete even-Fock multiplication constant `(4/3)^(d/2)` in all even dimensions, retaining arbitrary complex coherence. A global Majorana cosine and an exact 2-by-2 congruence prove positivity; independent exterior-basis replays verify all physical signs. The fixed-degree Yang constant remains unresolved in general. No additional quantum Pascal operator theorem or Lean declaration is claimed.
+
 ## 2026-12-05: Synchronize a complete free Yang core
 
 [Proof inheritance and exact scope](research/2026-12-05/yang-structural-closure/README.md). Yang now permits one complete six-dimensional even Fock core, arbitrarily many coherent six-dimensional 2/4 blocks, paired outside planes, and an unrestricted complex partner, with the original sharp constant for all allowed dimensions and mixed even degrees. Four exact validation entries and the real complex exterior-product interfaces passed independent replay. The latest CLR common-compensation branch was fully merged and its fourteen entries independently verified. General Yang and CLR remain unresolved; the published quantum Pascal theorem and its author attribution are preserved without a new Lean claim.
