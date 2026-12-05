@@ -1,5 +1,26 @@
 # Yang 全次数锐预算的研究同步
 
+## 再次推进：严格自映射与精确正权继承
+
+固定 [Yang d1dd427](https://github.com/felixfei-research/yang-conjecture/tree/d1dd427d5e85bea37a5ae9b5baafff6bdd98fc91/2026-12-05/proof-inheritance)。任意独立复输入的原锐域扩大为
+
+\[
+q\ge\max\!\left\{\frac65(p+1)^3,\;20p^2\right\},
+\qquad p\le q\le r\text{ 均为正偶数}.
+\]
+
+当 `p≥14` 时只需立方条件，最小次数没有上界。完整谱核的正负尾分别支付后，比值盒 `[1/5,5/2]` 严格内映；Brouwer 给内部正解。累积权的紧凸正多面体进一步排除线性核，故任意合法参数均能由一次有理消元准确取得完整物理正权。最后一条谱行确定正归一，实际配对接触确定原锐价格。
+
+合法单坐标升阶可预留
+
+\[
+\gamma_p=\frac1{32}\left(\frac2{25}\right)^{p/2}
+\]
+
+倍旧物理权，继承通道仍留至少一半新权，新生两通道有显式正下界。这是一条已证明、可执行的参数继承规则；较小旧域中的更强保留率仍保持。全部有理余量和一次旧域外跨次数构造通过根线程及两份独立重放。
+
+2026-12-05 06:37:39 UTC 再查三仓99个分支，没有外部新增研究提交。归属见 [Yang 文献记录](https://github.com/felixfei-research/yang-conjecture/blob/d1dd427d5e85bea37a5ae9b5baafff6bdd98fc91/2026-12-05/proof-inheritance/文献与归属.md)。本次扩充研究接口，没有新增 Lean 声明；一般近对角 Yang 仍未闭合。
+
 ## 后续：Rains 与 Roos 闭合整个单侧偶块代数
 
 [Yang 后续证明包](https://github.com/felixfei-research/yang-conjecture/tree/d1928b0827d1df9ed2bfb447fd642f614eecde6a/2026-12-05/proof-inheritance) 现已证明：第一输入在固定二维／四维正交分块中逐块偶占据、第二输入完全自由时，任意维数与任意正偶混合次数均保持 Yang 原锐常数。块数、相干扇区数、各分支复系数及跨块纠缠均无额外限制。
