@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-06",
+  "repository": "felixfei-research/quantum-pascal-conjecture",
+  "parent_commit": "a2813c7b5ce9c8942c62e7570e0ee08044ac2a56",
+  "preserved_history_parents": [
+    "46ef860c74132fcbe01a78673443922cf4a43a2f",
+    "dba530b56d68e8f8721d0b22d62b86da40bb3c72"
+  ],
+  "CLR_commit": "daa0833d85787c6ebaa40e988d775aff202a1513",
+  "Yang_commit": "cfdab6423d11f655be6df6ad4aa3d38d0bfe31d7",
+  "CLR_package": "research/2026-12-06/joint-compatibility",
+  "CLR_isolated_entries": 4,
+  "CLR_isolated_replay_status": "PASS",
+  "general_CLR_proved": false,
+  "general_Yang_proved": false,
+  "new_Lean_declarations": false,
+  "Lean_rebuilt": false,
+  "old_Lean_files_modified": false,
+  "new_unrestricted_parameter_coverage": false
+}

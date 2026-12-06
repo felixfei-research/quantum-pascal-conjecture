@@ -1,5 +1,9 @@
 # A machine-verified proof of the quantum Pascal conjecture via Euclidean descent
 
+## 2026-12-06：同步完整非线性响应与预算
+
+[三仓固定提交与使用资格](research/2026-12-06/joint-compatibility/README.md)接入 CLR `daa0833` 和 Yang `cfdab64`。非线性全阶来源准确连接实际净删除响应，径向输出商与核内费用沿用同一共享预算；四项后续隔离核验通过。一般 CLR／Yang 仍缺足额原锐比较，本次没有新增 Lean 声明或构建主张，已有形式化文件保持。
+
 ## 2026-12-06：同步共同父态与非线性锐接触
 
 [三仓固定提交、完整使用资格与核验](research/2026-12-06/joint-structure/README.md)合并 `46ef860` 与 `dba530b` 的两条同步历史，接入 CLR `f6c8af4` 及 Yang `be6e53a`。完整纯父态资格、全线性协变下腿的锐接触冗余和全阶非线性共同母式均已严格核准；非零 Schur 余块尚未给出一般原锐补偿。十一项新入口、旧结构十六入口和 Yang 正权原始系数分别准确重放。
