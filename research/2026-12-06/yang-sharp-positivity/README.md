@@ -1,6 +1,6 @@
 # Yang 共同正性与原锐费用
 
-日期：2026-12-06。合并本仓 6f891099bfe773e3778cb4820c7580d3abaf4f81 与 a2813c7b5ce9c8942c62e7570e0ee08044ac2a56，同步 Yang [b0d4d2c370f04eb47db989f195d4559ffc1544c6](https://github.com/felixfei-research/yang-conjecture/commit/b0d4d2c370f04eb47db989f195d4559ffc1544c6)。
+日期：2026-12-06。合并本仓 6f891099bfe773e3778cb4820c7580d3abaf4f81 与 a2813c7b5ce9c8942c62e7570e0ee08044ac2a56，同步 Yang [b0390b1ebfe2f9da8f317a952aa422df48e43e4c](https://github.com/felixfei-research/yang-conjecture/commit/b0390b1ebfe2f9da8f317a952aa422df48e43e4c)。
 
 **本次是解析研究接口同步。一般 Yang 原猜想尚未证明；Quantum Pascal 原正式定理、作者及形式化范围保持不变。**
 
@@ -58,7 +58,7 @@ CLR 已证全态二体界可以用于这里的实际 \(P\)。真实纯平衡极�
 
 ## 4. Quantum Pascal 形式化与原作者
 
-本仓全部 29 个 lean/ 文件已与原基线 f2bb5e28325d272d37b88f7389f7b967423f6409 逐 Git blob 核对，完全相同。本次不新增或修改 Lean 声明，不声称重跑 Lean 构建，也不把 rational character order 改称任意算子 PSD。
+本仓 lean/ 目录的 29 个工程文件（含 21 个 .lean 源码）已与原基线 f2bb5e28325d272d37b88f7389f7b967423f6409 逐 Git blob 核对，完全相同。本次不新增或修改 Lean 声明，不声称重跑 Lean 构建，也不把 rational character order 改称任意算子 PSD。
 
 Quantum Pascal 的原发布归属 Felix Dongting Fei、Chenxi Shan 保持。新联合补全及分级费用结果是外部解析接口；实际正性仍需相应共同映射、支撑和预算资格。
 
@@ -89,6 +89,6 @@ CLR 新包完整刻画双腿评价 Gram 来自同一纯父态的资格及准确�
 
 ## 核验与归属
 
-完整解析证明、精确符号核验、实际复外代数校准及独立审查，分别见 [Yang 固定新包](https://github.com/felixfei-research/yang-conjecture/tree/b0d4d2c370f04eb47db989f195d4559ffc1544c6/2026-12-06/sharp-positivity)。Yang 数学结果继承该包已记录的执行与审查；本次额外实际重放的 CLR 十一入口与其明确分开。source.json 固定提交、清单哈希、实际执行者及适用范围。
+完整解析证明、精确符号核验、实际复外代数校准及独立审查，分别见 [Yang 固定新包](https://github.com/felixfei-research/yang-conjecture/tree/b0390b1ebfe2f9da8f317a952aa422df48e43e4c/2026-12-06/sharp-positivity)。Yang 数学结果继承该包已记录的执行与审查；本次额外实际重放的 CLR 十一入口与其明确分开。source.json 固定提交、清单哈希、实际执行者及适用范围。
 
 Felix 的完整来源、联合生成、共同补偿与原锐继承研究方向保持原归属。半迹谱界归属于 Rana，固定次数 PPT 分块先例归属于 Benatti–Floreanini–Marzolino，经典 W 态完全可分稳健性 \(9/4\) 归属于 Hayashi 等人；本轮实际外空间接口、PPT 固定主块下界、预算分离及中路／端点推导按 Yang 原文分别署名。既有 CAR、Haar、Schur、Hodge 等经典方法不重新认领。

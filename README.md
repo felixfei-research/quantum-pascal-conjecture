@@ -2,9 +2,9 @@
 
 ## 2026-12-06：共同正性生成与原锐费用
 
-[Yang 共同补全、全阶准确费用及 provenance 勘误](research/2026-12-06/yang-sharp-positivity/README.md)接入 Yang `b0d4d2c370f04eb47db989f195d4559ffc1544c6`，合并 `6f89109` 与 `a2813c7` 两条完整同步历史。全 cut 共同正性扩张及全阶 `9/4` 最优完整临界补全已核准；原锐零外费用继承失败，真实中路已归约到二体纯度，带权 `Q3−R_N` 端点组合尚待共同支付。完整两端点／总行 Schur 身份进一步给出正常退款与端点方差的同一准确价格，保留同源交叉；未给 R_N 独立下界。
+[Yang 共同补全、全阶准确费用及 provenance 勘误](research/2026-12-06/yang-sharp-positivity/README.md)接入 Yang `b0390b1ebfe2f9da8f317a952aa422df48e43e4c`，合并 `6f89109` 与 `a2813c7` 两条完整同步历史。全 cut 共同正性扩张及全阶 `9/4` 最优完整临界补全已核准；原锐零外费用继承失败，真实中路已归约到二体纯度，带权 `Q3−R_N` 端点组合尚待共同支付。完整两端点／总行 Schur 身份进一步给出正常退款与端点方差的同一准确价格，保留同源交叉；未给 R_N 独立下界。
 
-一般 Yang、一般 CLR 未完成。Quantum Pascal 原定理、Felix Dongting Fei 与 Chenxi Shan 的归属、全部 29 个 Lean 文件保持；没有新增 Lean 声明或构建主张。新说明仅记录三处旧 provenance 字段勘误，冻结文件保留原字节。
+一般 Yang、一般 CLR 未完成。Quantum Pascal 原定理、Felix Dongting Fei 与 Chenxi Shan 的归属、lean/ 目录的 29 个工程文件（含 21 个 .lean 源码）保持；没有新增 Lean 声明或构建主张。新说明仅记录三处旧 provenance 字段勘误，冻结文件保留原字节。
 
 ## 2026-12-06：同步共同父态与非线性锐接触
 

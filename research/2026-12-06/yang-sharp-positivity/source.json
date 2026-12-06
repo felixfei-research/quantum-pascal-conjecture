@@ -2,10 +2,10 @@
   "schema_version": 1,
   "date": "2026-12-06",
   "yang_repository": "felixfei-research/yang-conjecture",
-  "yang_commit": "b0d4d2c370f04eb47db989f195d4559ffc1544c6",
+  "yang_commit": "b0390b1ebfe2f9da8f317a952aa422df48e43e4c",
   "yang_path": "2026-12-06/sharp-positivity",
   "yang_manifest_path": "2026-12-06/sharp-positivity/manifest.json",
-  "yang_manifest_sha256": "1d4d806c296b8434ef833454916ea16e538d814bdd21a9f44007086c8257861e",
+  "yang_manifest_sha256": "42f2f0fbe4d1f2d44df659464ca29c8e070c35659820f3a241c99d985d9e692b",
   "yang_anchor": "89246d55694f47d9a7d984ff91a260315f316be5",
   "yang_inherited_parametric_head": "64ddba36411f996479b990e50d6dca52a597ac68",
   "yang_parallel_structure_head": "be6e53a9b60d55894b09bc89429435b804ba9b58",
@@ -58,10 +58,12 @@
     "Lean_files_changed": false,
     "new_Lean_declarations": false,
     "Lean_rebuilt": false,
-    "Lean_files_checked": 29,
     "Lean_baseline": "f2bb5e28325d272d37b88f7389f7b967423f6409",
-    "all_29_git_blobs_equal_baseline": true,
-    "rational_character_order_not_promoted_to_arbitrary_operator_PSD": true
+    "rational_character_order_not_promoted_to_arbitrary_operator_PSD": true,
+    "Lean_project_files_checked": 29,
+    "Lean_source_files_checked": 21,
+    "Lean_supporting_files_checked": 8,
+    "all_29_project_git_blobs_equal_baseline": true
   },
   "attribution": {
     "research_direction": "Felix: complete common sources, joint generation, shared compensation, original sharp-constant inheritance",
@@ -117,5 +119,7 @@
     }
   ],
   "historical_frozen_files_modified": false,
-  "errata_verified_by": "Recomputed UTF-8 Git blob and SHA-256 of exact fixed-commit Yang manifests and the two corresponding CLR sync source.json files."
+  "errata_verified_by": "Recomputed UTF-8 Git blob and SHA-256 of exact fixed-commit Yang manifests and the two corresponding CLR sync source.json files.",
+  "research_merge_commit": "792bd3fcee9cbcc93a5dbe69393826091599c419",
+  "parent_commits_scope": "Original research-merge parents; this follow-up sync revision retains that merge in its ancestry."
 }
