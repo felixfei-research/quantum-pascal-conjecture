@@ -1,5 +1,9 @@
 # A machine-verified proof of the quantum Pascal conjecture via Euclidean descent
 
+## 2026-12-05：接入完整相干转移块
+
+[矩阵完成、来源与准确范围](research/2026-12-05/yang-coherent-blocks/README.md)。同步 Yang `665fa70`：任意阶空穴交叉的绝对闭式、三个切割的完整四格 Schmidt／Schur 完成，以及九列有序中路的真实全谱与条件方差。596 个自由参数系数和 2,250 个复矩阵项已准确核验。原 Yang 三割共同锐费用仍待闭合；保留全部旧文件与归属，不新增参数或 Lean 声明。
+
 ## 2026-12-05：接入全阶转移与任意包临界继承
 
 [解析身份、准确范围和来源](2026-12-05/yang-transfer/README.md)。同步 Yang `4b45553`：完整全阶目标谱与正 Newton 价格、任意复外形式的临界传递，以及平坦配对二形式的真正乘积中路。完整六列 Schur 余项与原锐常数递推比均有精确核验。一般 Yang 仍待三个切割的共同相干费用；本同步不新增参数覆盖或 Lean 声明，保留全部旧文件与贡献归属。
