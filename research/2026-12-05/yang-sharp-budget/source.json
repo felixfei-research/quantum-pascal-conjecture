@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-05",
+  "upstream_repository": "felixfei-research/yang-conjecture",
+  "upstream_commit": "64ddba36411f996479b990e50d6dca52a597ac68",
+  "upstream_path": "2026-12-05/structural-proof/adjacent-transfer/ordered-middle/sharp-budget",
+  "manifest_git_blob": "8e5e4c5a3d83f45a133461d3406634c4ccc444f6",
+  "manifest_sha256": "af0735ae909175e8ac6aa51d93d577a1f35ca1a320e8fdd36f0d4ef967206e7a",
+  "payload_files": 14,
+  "payload_bytes": 71589,
+  "repository_parent": "a609b161d5b096f54389c2027c76df1a791bebaf",
+  "general_yang_proved": false,
+  "new_unrestricted_parameter_coverage": false,
+  "lean_changes": false,
+  "attribution": "Felix research direction; inherited and classical results retain original attribution; new derivations and reviews are itemized upstream"
+}

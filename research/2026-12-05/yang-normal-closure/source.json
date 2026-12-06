@@ -1,0 +1,14 @@
+{
+  "schema": "yang-normal-closure-sync-v1",
+  "date": "2026-12-05",
+  "yang_commit": "fd31a8de9e87bb9649c863428bc871b858e8fb96",
+  "yang_path": "2026-12-05/structural-proof/adjacent-transfer/ordered-middle/sharp-budget/normal-closure",
+  "yang_manifest_sha256": "d8576301de3e5666fde4478ece086633ef9d20038f4c0f089fdf32d058b2bafa",
+  "yang_manifest_blob": "1cac1c3de754dcdf7c159617cd8389abf435d637",
+  "yang_payload_files": 7,
+  "yang_payload_bytes": 54448,
+  "target_parent_commit": "6f891099bfe773e3778cb4820c7580d3abaf4f81",
+  "general_yang_proved": false,
+  "new_unrestricted_yang_coverage": false,
+  "new_lean_claims": false
+}
