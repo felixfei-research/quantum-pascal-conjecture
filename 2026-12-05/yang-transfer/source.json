@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-05",
+  "parent": "931c63d2fbb8312515b61e49473be02c329fe9c3",
+  "yang_commit": "4b455531b2206527315c9666500b6f32e1f51549",
+  "yang_manifest_blob": "7519a60fe3114918f5100f83a6cc02c2ffab13e8",
+  "yang_manifest_sha256": "60720464c7a67dec5b6548333be9061b6da9dd275c8f7b5e113b259fe69d0e7d",
+  "general_yang_proved": false,
+  "new_parameter_coverage": false,
+  "new_lean_claims": false,
+  "scope": "Analytic source synchronization; preserve all inherited files and attribution."
+}
