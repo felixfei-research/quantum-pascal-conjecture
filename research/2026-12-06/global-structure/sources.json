@@ -2,7 +2,7 @@
   "date": "2026-12-06",
   "yang": {
     "repository": "felixfei-research/yang-conjecture",
-    "ref": "fc5235fe4988be6670c1a2dea88b7ddf4d30cc15",
+    "ref": "71603fb79ab70ffac9a082f67e258b254c19616f",
     "package": "2026-12-06/global-structure",
     "pr": 13,
     "url": "https://github.com/felixfei-research/yang-conjecture/pull/13"
@@ -139,5 +139,10 @@
     }
   ],
   "lean_rerun": false,
-  "scope": "Public interface synchronization and provenance only; no new private proof text mirrored."
+  "scope": "Public interface synchronization and provenance only; no new private proof text mirrored.",
+  "synchronization_pull_requests": {
+    "yang": "https://github.com/felixfei-research/yang-conjecture/pull/13",
+    "clr": "https://github.com/felixfei-research/carlen-lieb-reuvers/pull/16",
+    "quantum_pascal": "https://github.com/felixfei-research/quantum-pascal-conjecture/pull/7"
+  }
 }
