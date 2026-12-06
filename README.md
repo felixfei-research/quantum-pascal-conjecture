@@ -1,5 +1,9 @@
 # A machine-verified proof of the quantum Pascal conjecture via Euclidean descent
 
+## 2026-12-05：接入共同配对核与完整正常余项
+
+[准确来源、证明范围与审查](research/2026-12-05/yang-normal-closure/README.md)。同步 Yang fd31a8d：任意混合次数的二次均值交换子全部消去，共同二体正块保留六种删除分配的完整复交叉；共同界有核时已严格迫出同一平坦配对输入。未融合端点与完整正常 Hessian 的全算子合同给出准确相邻锐比及两余块的共同费用。一般 Yang 仍缺真正最大点的足额预算或共同零方向，不增加无结构参数覆盖或 Lean 声明。
+
 ## 2026-12-05：消去 Yang 真实费用与极值均值
 
 [完整来源、准确范围和核验](research/2026-12-05/yang-sharp-budget/README.md)。同步 Yang `64ddba3`：混合四格上下费用与实际中路接通，全部纯极值端点均值准确消去；融合范数直接接入 CLR 全粒子数二体全态界。平衡一体来源另有准确 Gram 及完整正常缺陷。三项精确入口和五篇证明保留分开的执行／独审记录。一般 Yang 的二体端点共同锐费用仍开放，本次不扩大参数范围或 Lean 声明。
