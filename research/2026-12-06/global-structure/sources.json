@@ -1,0 +1,143 @@
+{
+  "date": "2026-12-06",
+  "yang": {
+    "repository": "felixfei-research/yang-conjecture",
+    "ref": "fc5235fe4988be6670c1a2dea88b7ddf4d30cc15",
+    "package": "2026-12-06/global-structure",
+    "pr": 13,
+    "url": "https://github.com/felixfei-research/yang-conjecture/pull/13"
+  },
+  "clr": {
+    "repository": "felixfei-research/carlen-lieb-reuvers",
+    "ref": "65beab400779b2ff771d28396a1514248c514813"
+  },
+  "quantum_pascal_sources": [
+    "b6f037e7002b05422380e18723b140be960a3541",
+    "3e5e12efbe07c4cc1355daf68318d4fe6351a425"
+  ],
+  "support_pattern": {
+    "ref": "091818a5d7b88869ca0b03b6267ff7986c98085c",
+    "pr": 13
+  },
+  "status": "General Yang and general CLR remain unproved.",
+  "lean_files": [
+    {
+      "path": "lean/Audit.lean",
+      "git_blob": "61bb22b2164e3dd20cc2cefb322bead14c9fa5d6"
+    },
+    {
+      "path": "lean/QuantumPascal.lean",
+      "git_blob": "0e3e257072f6b322aafb935a9aefb3f9efa1b97d"
+    },
+    {
+      "path": "lean/QuantumPascal/Bases.lean",
+      "git_blob": "25f08733e35ff70d152a2629091d9377464012d4"
+    },
+    {
+      "path": "lean/QuantumPascal/Binomial.lean",
+      "git_blob": "29d0d388818e498cab7db8bc359a50f731473492"
+    },
+    {
+      "path": "lean/QuantumPascal/Characters.lean",
+      "git_blob": "e02834dd97941e37480213d797553e067012d5c4"
+    },
+    {
+      "path": "lean/QuantumPascal/Coefficient.lean",
+      "git_blob": "bf3e5d9bdd3fbcd74e23fbc5a7edbab5daa52401"
+    },
+    {
+      "path": "lean/QuantumPascal/Concordance.lean",
+      "git_blob": "eb459d7b8f3a8f725437c7d3a799f7f22e93cbd3"
+    },
+    {
+      "path": "lean/QuantumPascal/Descent.lean",
+      "git_blob": "7683d4884e2f092787a286f186eed8bd4bba6cc6"
+    },
+    {
+      "path": "lean/QuantumPascal/DescentInduction.lean",
+      "git_blob": "974cbe04e25e6adb08d231c543b03cb4ef367056"
+    },
+    {
+      "path": "lean/QuantumPascal/Diagonal.lean",
+      "git_blob": "45f68b3cfbb037699e8b731d16c1dc332ca4b684"
+    },
+    {
+      "path": "lean/QuantumPascal/Expansion.lean",
+      "git_blob": "4a4968cea75a811600714cf660af9170d24f22a9"
+    },
+    {
+      "path": "lean/QuantumPascal/OrderEquivalence.lean",
+      "git_blob": "fcc3af291e700cfc3407b60f453c712467060914"
+    },
+    {
+      "path": "lean/QuantumPascal/Parameters.lean",
+      "git_blob": "177c72db18ea45d0648e168f570eacbe01620e55"
+    },
+    {
+      "path": "lean/QuantumPascal/Pfaff.lean",
+      "git_blob": "8f3615015e3ce222fb4298f0cbe05d51cba8b868"
+    },
+    {
+      "path": "lean/QuantumPascal/PfaffFactors.lean",
+      "git_blob": "8bf273b4b1db64e565706d5468ae9721c067a2cf"
+    },
+    {
+      "path": "lean/QuantumPascal/ProductBases.lean",
+      "git_blob": "ee5a90ca8c11d4061f9817c7c33babeb6cc8eb7d"
+    },
+    {
+      "path": "lean/QuantumPascal/Representation.lean",
+      "git_blob": "5dd8fd8f287ef5db18ebd043d9d1b4ff371a1519"
+    },
+    {
+      "path": "lean/QuantumPascal/SignedProduct.lean",
+      "git_blob": "23147e2dd81a8e5dcfc83ae9e59fdfd9ed137ec5"
+    },
+    {
+      "path": "lean/QuantumPascal/SingleEntry.lean",
+      "git_blob": "666df287c5f56679481868b2b063aa1c8d734d38"
+    },
+    {
+      "path": "lean/QuantumPascal/WeightCone.lean",
+      "git_blob": "0b88e5cc2d2a9a19bae7a2b1000c5358e8594ad6"
+    },
+    {
+      "path": "lean/QuantumPascal/WeightEnumeration.lean",
+      "git_blob": "c011c1531615b66b1d5c0ea248b63f0dc72a7bd2"
+    },
+    {
+      "path": "lean/README.md",
+      "git_blob": "8085cd0766647a62d2477ee9f8a6562225954cb7"
+    },
+    {
+      "path": "lean/lake-manifest.json",
+      "git_blob": "954b36d73e3e7f21354b414dc7c5d6d9462a649b"
+    },
+    {
+      "path": "lean/lakefile.toml",
+      "git_blob": "cb989100cb05c54a6f14a2c228176e6688c2b067"
+    },
+    {
+      "path": "lean/lean-toolchain",
+      "git_blob": "c00a53503cc3cc776c290056ed21ce7e5d80b083"
+    },
+    {
+      "path": "lean/logs/axioms.log",
+      "git_blob": "81ecd91ee8f1ef23532ff0782917ad7fb42ab60d"
+    },
+    {
+      "path": "lean/logs/bootstrap.log",
+      "git_blob": "5a935a9624281c2016f1bd969fc91616d57497a3"
+    },
+    {
+      "path": "lean/logs/clean-build.log",
+      "git_blob": "8a029157d19b09b409b3669fc9df5544cafc064d"
+    },
+    {
+      "path": "lean/verify.sh",
+      "git_blob": "f1c37562af22988ff73661611742cf6c7e0f1bae"
+    }
+  ],
+  "lean_rerun": false,
+  "scope": "Public interface synchronization and provenance only; no new private proof text mirrored."
+}
