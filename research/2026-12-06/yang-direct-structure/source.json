@@ -1,19 +1,23 @@
 {
   "date": "2026-12-06",
   "repository": "felixfei-research/quantum-pascal-conjecture",
-  "first_parent": "bdaa3bb0b65ced5eed525d4f8024db16a6379fcc",
-  "base_tree": "48e33ff8c341bd8dd337b47bac81b7b74bf2d6eb",
-  "additional_parents": [
-    "038a710aae4aaba0a17b510399adbaed411b4e31",
-    "634b1e7ce0aee15165c06cbba780a15115b20e0a"
-  ],
+  "first_parent": "4b94e2d310addbaa9b3217e439b0b4fb72094895",
+  "base_tree": "7ee819e4d0771b40848553842ee1498a1b49b469",
+  "additional_parents": [],
   "yang": {
     "repository": "felixfei-research/yang-conjecture",
-    "commit": "ba66e60f7ea819e4f504c9d31174f7419272c84f",
-    "url": "https://github.com/felixfei-research/yang-conjecture/tree/ba66e60f7ea819e4f504c9d31174f7419272c84f/2026-12-06/direct-structure",
+    "commit": "c1b2b774bdd42846f4347a05e3bcc4944e8ad1b7",
+    "url": "https://github.com/felixfei-research/yang-conjecture/tree/c1b2b774bdd42846f4347a05e3bcc4944e8ad1b7/2026-12-06/direct-structure",
     "pr": "https://github.com/felixfei-research/yang-conjecture/pull/11",
-    "exact_replay_entries": 10,
-    "general_yang_proved": false
+    "exact_replay_entries": 13,
+    "general_yang_proved": false,
+    "previous_commit": "ba66e60f7ea819e4f504c9d31174f7419272c84f",
+    "exact_replay_breakdown": {
+      "initial": 10,
+      "continuation": 3
+    },
+    "continuation_url": "https://github.com/felixfei-research/yang-conjecture/tree/c1b2b774bdd42846f4347a05e3bcc4944e8ad1b7/2026-12-06/direct-structure/joint-output",
+    "fixed_inverse_degree_source_negative_on_balanced_inputs": true
   },
   "verbatim_added_blobs": [
     {
@@ -108,5 +112,11 @@
     "lean_sources_unchanged": 21,
     "lean_build_run": false,
     "new_lean_declarations": false
-  }
+  },
+  "initial_merge_commit": "4b94e2d310addbaa9b3217e439b0b4fb72094895",
+  "initial_merge_parents": [
+    "bdaa3bb0b65ced5eed525d4f8024db16a6379fcc",
+    "038a710aae4aaba0a17b510399adbaed411b4e31",
+    "634b1e7ce0aee15165c06cbba780a15115b20e0a"
+  ]
 }

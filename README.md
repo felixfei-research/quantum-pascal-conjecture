@@ -2,7 +2,9 @@
 
 ## 2026-12-06：Yang 直接结构与正积分继承
 
-同步 [Yang ba66e60](https://github.com/felixfei-research/yang-conjecture/tree/ba66e60f7ea819e4f504c9d31174f7419272c84f/2026-12-06/direct-structure) 的共同 SL 归一、二次矩缺陷消元、联合质量流及共同截面质量正分解。一般 Yang 尚未完成；本仓保留共同因子、支撑对齐及严格下降条件，全部 29 个 Lean 工程文件维持原 blob。详见[同步说明](research/2026-12-06/yang-direct-structure/README.md)。接续最新三条并行历史，旧证明和全部新增节保留。
+同步 [Yang c1b2b77](https://github.com/felixfei-research/yang-conjecture/tree/c1b2b774bdd42846f4347a05e3bcc4944e8ad1b7/2026-12-06/direct-structure) 的共同 SL 归一、二次矩缺陷消元、联合质量流及共同截面质量正分解。一般 Yang 尚未完成；本仓保留共同因子、支撑对齐及严格下降条件，全部 29 个 Lean 工程文件维持原 blob。详见[同步说明](research/2026-12-06/yang-direct-structure/README.md)。接续最新三条并行历史，旧证明和全部新增节保留。
+
+后续[共同输出与继承边界](https://github.com/felixfei-research/yang-conjecture/tree/c1b2b774bdd42846f4347a05e3bcc4944e8ad1b7/2026-12-06/direct-structure/joint-output)已给出完整逐平面 Hodge 消元，并构造既定逆次数权伴随源的精确平衡负族。正系数与原始 CP 传递仍需保留同源交叉和真实乘法资格；不能自动支付完整奇输出。十三个 Yang 精确入口已隔离通过，一般原猜想仍未完成。
 
 ## 2026-12-05：接入共同配对核与完整正常余项
 
