@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-06",
+  "yang_repository": "felixfei-research/yang-conjecture",
+  "yang_commit": "b0d4d2c370f04eb47db989f195d4559ffc1544c6",
+  "yang_path": "2026-12-06/sharp-positivity",
+  "yang_manifest_path": "2026-12-06/sharp-positivity/manifest.json",
+  "yang_manifest_sha256": "1d4d806c296b8434ef833454916ea16e538d814bdd21a9f44007086c8257861e",
+  "yang_anchor": "89246d55694f47d9a7d984ff91a260315f316be5",
+  "yang_inherited_parametric_head": "64ddba36411f996479b990e50d6dca52a597ac68",
+  "yang_parallel_structure_head": "be6e53a9b60d55894b09bc89429435b804ba9b58",
+  "clr_parallel_structure": {
+    "commit": "f6c8af490dac799ec56ff01418e791a5704975b1",
+    "path": "research/2026-12-06/joint-structure",
+    "manifest_git_blob": "81ae2b1bfcb04287a1d53e227c7944a88fb4c023",
+    "manifest_sha256": "6e25a5357e7129ee7f096e95491bb87196c37688a379873039e89438f9a7cd42",
+    "analytic_interfaces": [
+      "complete common pure-parent Gram extraction",
+      "Slater-contact redundancy of all linear unitary-covariant conjugate sources",
+      "joint nonlinear multiplication-defect sources with five-copy homogeneity",
+      "physical same-parity interior peaks",
+      "sharp fixed-particle-number pure-loss output purity"
+    ],
+    "yang_qualification": "CLR stationarity does not follow from Yang stationarity. Slater-zero nonlinear defects need separate Yang paired-contact and sharp-cost verification. Complete CLR Gram qualification is not an identification of the Yang critical PPT cone.",
+    "replay": {
+      "executor": "Yang sync_clr_pascal agent",
+      "status": "PASS",
+      "isolated": true,
+      "entries": 11,
+      "manifest_payload_files": 37,
+      "exact_receipts_match": true,
+      "network_used": false,
+      "optimizer_used": false,
+      "full_N22_G13_rebuilt": false,
+      "full_Yang_GT_data_regenerated": false,
+      "Lean_rebuilt": false
+    }
+  },
+  "results": {
+    "joint_PPT_completion": "Fixed-total principal block has a simultaneous extension for all specified cuts iff every internal partially transposed compression is PSD; one common linear CP map suffices on this feasible cone.",
+    "complete_PPT_preserving_with_arbitrary_ancilla_claimed": false,
+    "all_even_bundle_completion": "For every k>=1, the specified equal three-path physical source has optimal total extension trace 9/4, added trace 5/4; a fully separable extension attains it and satisfies all three complete even-Fock coherent critical kernels.",
+    "zero_external_price": "The original-degree Yang budget extended by zero outside total degree has gap -(k+17)/(3*(k+3)); this rejects free external-price inheritance, not the original fixed-local-degree Yang conjecture.",
+    "middle_price": "At a genuine balanced common-source pure global maximum, middle prices reduce exactly to the actual two-body purity P.",
+    "endpoint_budget": "A complete two-endpoint/total-row Schur identity holds at actual mixed-degree global maxima, using the same hole Gamma_2 kernel and its pseudoinverse with all cross terms retained. In the balanced case, normal refund plus endpoint Schur variance has one exact nonnegative joint price. This is not a separate lower bound for R_N, and universal sharp payment remains open.",
+    "general_Yang_proved": false,
+    "general_CLR_proved": false,
+    "new_unrestricted_parameter_coverage": false,
+    "normal_refund_independent_lower_bound_proved": false
+  },
+  "inherited_CLR_scope": {
+    "all_N": "two-body and complementary order",
+    "all_orders": "min(N,d-N)<=22",
+    "all_dimensions": "d<=45",
+    "pure_structural_all_orders": "G13 with the original hypothesis"
+  },
+  "formalization": {
+    "Lean_files_changed": false,
+    "new_Lean_declarations": false,
+    "Lean_rebuilt": false,
+    "Lean_files_checked": 29,
+    "Lean_baseline": "f2bb5e28325d272d37b88f7389f7b967423f6409",
+    "all_29_git_blobs_equal_baseline": true,
+    "rational_character_order_not_promoted_to_arbitrary_operator_PSD": true
+  },
+  "attribution": {
+    "research_direction": "Felix: complete common sources, joint generation, shared compensation, original sharp-constant inheritance",
+    "classical_tools": "CAR, Haar integration, Schur theory, Hodge duality, HS extraction, Ward identities and Lefschetz theory retain their original attribution",
+    "completion_literature": "Rana; Benatti-Floreanini-Marzolino; Vidal-Tarrach/Steiner; Hayashi et al., with exact scope in Yang research text",
+    "quantum_pascal_authors": [
+      "Felix Dongting Fei",
+      "Chenxi Shan"
+    ],
+    "technical_contributions": "See fixed Yang and CLR source texts for the individual research agents and independent audits; no exhaustive priority claim."
+  },
+  "repository": "felixfei-research/quantum-pascal-conjecture",
+  "path": "research/2026-12-06/yang-sharp-positivity",
+  "parent_commits": [
+    "6f891099bfe773e3778cb4820c7580d3abaf4f81",
+    "a2813c7b5ce9c8942c62e7570e0ee08044ac2a56"
+  ],
+  "parent_README_git_blob": "89942c5b29e87d393f930c8a96c2c9a6fa94480d",
+  "parallel_tree": {
+    "new_package_files": 2,
+    "already_shared_spectral_sync_files": 2,
+    "old_paths_preserved": true,
+    "parallel_README_history_preserved": true
+  },
+  "historical_provenance_errata": [
+    {
+      "path": "2026-12-05/yang-transfer/source.json",
+      "field": "yang_manifest_sha256",
+      "recorded": "60720464c7a67dec5b6548333be9061b6da9dd275c8f7b5e113b259fe69d0e7d",
+      "correct": "15865b50b9d6e96232bea206e05c915dfe655ca3c706ccb7dd56042b23691f6a",
+      "actual_recorded_object": "CLR same-path source.json",
+      "yang_commit": "4b455531b2206527315c9666500b6f32e1f51549",
+      "yang_path": "2026-12-05/structural-proof/adjacent-transfer/manifest.json",
+      "yang_manifest_git_blob": "7519a60fe3114918f5100f83a6cc02c2ffab13e8"
+    },
+    {
+      "path": "research/2026-12-05/yang-coherent-blocks/source.json",
+      "field": "yang_manifest_blob",
+      "recorded": "ed57c13a2dff149442b72c6b5cd8a042a89e2a54",
+      "correct": "7dedcf8e5d9429c7d256b925f4c74049e2a88afb",
+      "actual_recorded_object": "CLR same-path source.json",
+      "yang_commit": "665fa70ca2c8389717a30b2c7db6b8dd4ce72e5f",
+      "yang_path": "2026-12-05/structural-proof/adjacent-transfer/ordered-middle/manifest.json"
+    },
+    {
+      "path": "research/2026-12-05/yang-coherent-blocks/source.json",
+      "field": "yang_manifest_sha256",
+      "recorded": "b4dde6e3f3c4c809efe2682657a88c0addf17042146eff6c603b5490f0033c72",
+      "correct": "0ea889e6a107ea9599246578f7c73c000eb7c78b48245cc4611bedf1a680505f",
+      "actual_recorded_object": "CLR same-path source.json",
+      "yang_commit": "665fa70ca2c8389717a30b2c7db6b8dd4ce72e5f",
+      "yang_path": "2026-12-05/structural-proof/adjacent-transfer/ordered-middle/manifest.json"
+    }
+  ],
+  "historical_frozen_files_modified": false,
+  "errata_verified_by": "Recomputed UTF-8 Git blob and SHA-256 of exact fixed-commit Yang manifests and the two corresponding CLR sync source.json files."
+}
