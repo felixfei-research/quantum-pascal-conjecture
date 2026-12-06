@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-06",
+  "parent_commits": [
+    "46ef860c74132fcbe01a78673443922cf4a43a2f",
+    "dba530b56d68e8f8721d0b22d62b86da40bb3c72"
+  ],
+  "CLR_commit": "f6c8af490dac799ec56ff01418e791a5704975b1",
+  "Yang_commit": "be6e53a9b60d55894b09bc89429435b804ba9b58",
+  "merged_parallel_files": [
+    "research/2026-12-05/clr-joint-spectral-compensation/README.md",
+    "research/2026-12-05/clr-joint-spectral-compensation/sync.json"
+  ],
+  "general_CLR_proved": false,
+  "general_Yang_proved": false,
+  "new_Lean_declarations": false,
+  "Lean_rebuilt": false,
+  "source_publication_check": {
+    "status": "PASS",
+    "commit": "f6c8af490dac799ec56ff01418e791a5704975b1",
+    "base_commit": "b8e098ddcf1bad651b2dfe40d956cf6d62e72f25",
+    "all_old_paths_retained": true,
+    "planned_files_verified": 41,
+    "unplanned_changes": 0,
+    "old_blobs": 2888,
+    "new_blobs": 2927
+  }
+}

@@ -1,11 +1,25 @@
 # A machine-verified proof of the quantum Pascal conjecture via Euclidean descent
 
+## 2026-12-06：同步完整非线性响应与预算
+
+[三仓固定提交与使用资格](research/2026-12-06/joint-compatibility/README.md)接入 CLR `daa0833` 和 Yang `cfdab64`。非线性全阶来源准确连接实际净删除响应，径向输出商与核内费用沿用同一共享预算；四项后续隔离核验通过。一般 CLR／Yang 仍缺足额原锐比较，本次没有新增 Lean 声明或构建主张，已有形式化文件保持。
+
+## 2026-12-06：同步共同父态与非线性锐接触
+
+[三仓固定提交、完整使用资格与核验](research/2026-12-06/joint-structure/README.md)合并 `46ef860` 与 `dba530b` 的两条同步历史，接入 CLR `f6c8af4` 及 Yang `be6e53a`。完整纯父态资格、全线性协变下腿的锐接触冗余和全阶非线性共同母式均已严格核准；非零 Schur 余块尚未给出一般原锐补偿。十一项新入口、旧结构十六入口和 Yang 正权原始系数分别准确重放。
+
+一般 CLR、一般 Yang 仍未完成；既有 Quantum Pascal 定理、全部 Lean 源文件、发布与作者贡献保持。本次没有新增 Lean 声明或构建验证主张。
+
 ## 2026-12-05：同步全阶共同来源与结构继承
 
 接入 CLR `c3b4d1abcac5af9410e3a56f1c893b40a2d2533d` 及其完整继承的联合谱补偿 `f3a9ac1`，同步 Yang `ec470c3`。全阶原始两腿、相邻层完整张量关系、共同 Parseval、完整 Euler 投影费用与一体稳定子桥，为三仓提供保留真实来源资格的统一接口；16 个入口隔离重放通过。一般 CLR 与一般 Yang 的足额锐比较仍未完成，数值缺口与准确形式边界均不作为物理反例。Quantum Pascal 原有定理、作者归属、Lean 源树及发布保持原声明；本次没有新增 Lean 声明或构建验证主张。
 
 [同步说明与准确范围](research/2026-12-05/structural-inheritance/README.md)。
 
+
+## 2026-12-05: Synchronize CLR spectral compensation
+
+[Sharp scope, exact Pascal inheritance, and source qualifications](research/2026-12-05/clr-joint-spectral-compensation/README.md). CLR now covers all orders through 22 particles or holes, while pure G13 states have a separate all-N result. New shared spectral credits and full-form Gaussian interfaces have exact proofs and raw-CAR checks. A complete N105 diagnostic still leaves a low-region gap; general CLR and Yang remain open. This update preserves the Quantum Pascal proof and attribution, with no new Lean declaration or build claim.
 
 ## 2026-12-05: Synchronize universal joint generation
 
