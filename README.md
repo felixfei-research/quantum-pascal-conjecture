@@ -1,5 +1,9 @@
 # A machine-verified proof of the quantum Pascal conjecture via Euclidean descent
 
+## 2026-12-05：消去 Yang 真实费用与极值均值
+
+[完整来源、准确范围和核验](research/2026-12-05/yang-sharp-budget/README.md)。同步 Yang `64ddba3`：混合四格上下费用与实际中路接通，全部纯极值端点均值准确消去；融合范数直接接入 CLR 全粒子数二体全态界。平衡一体来源另有准确 Gram 及完整正常缺陷。三项精确入口和五篇证明保留分开的执行／独审记录。一般 Yang 的二体端点共同锐费用仍开放，本次不扩大参数范围或 Lean 声明。
+
 ## 2026-12-05：接入完整相干转移块
 
 [矩阵完成、来源与准确范围](research/2026-12-05/yang-coherent-blocks/README.md)。同步 Yang `665fa70`：任意阶空穴交叉的绝对闭式、三个切割的完整四格 Schmidt／Schur 完成，以及九列有序中路的真实全谱与条件方差。596 个自由参数系数和 2,250 个复矩阵项已准确核验。原 Yang 三割共同锐费用仍待闭合；保留全部旧文件与归属，不新增参数或 Lean 声明。
