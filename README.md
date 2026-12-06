@@ -1,5 +1,39 @@
 # A machine-verified proof of the quantum Pascal conjecture via Euclidean descent
 
+## 2026-12-06：Yang 直接结构与正积分继承
+
+同步 [Yang c1b2b77](https://github.com/felixfei-research/yang-conjecture/tree/c1b2b774bdd42846f4347a05e3bcc4944e8ad1b7/2026-12-06/direct-structure) 的共同 SL 归一、二次矩缺陷消元、联合质量流及共同截面质量正分解。一般 Yang 尚未完成；本仓保留共同因子、支撑对齐及严格下降条件，全部 29 个 Lean 工程文件维持原 blob。详见[同步说明](research/2026-12-06/yang-direct-structure/README.md)。接续最新三条并行历史，旧证明和全部新增节保留。
+
+后续[共同输出与继承边界](https://github.com/felixfei-research/yang-conjecture/tree/c1b2b774bdd42846f4347a05e3bcc4944e8ad1b7/2026-12-06/direct-structure/joint-output)已给出完整逐平面 Hodge 消元，并构造既定逆次数权伴随源的精确平衡负族。正系数与原始 CP 传递仍需保留同源交叉和真实乘法资格；不能自动支付完整奇输出。十三个 Yang 精确入口已隔离通过，一般原猜想仍未完成。
+
+## 2026-12-05：接入共同配对核与完整正常余项
+
+[准确来源、证明范围与审查](research/2026-12-05/yang-normal-closure/README.md)。同步 Yang fd31a8d：任意混合次数的二次均值交换子全部消去，共同二体正块保留六种删除分配的完整复交叉；共同界有核时已严格迫出同一平坦配对输入。未融合端点与完整正常 Hessian 的全算子合同给出准确相邻锐比及两余块的共同费用。一般 Yang 仍缺真正最大点的足额预算或共同零方向，不增加无结构参数覆盖或 Lean 声明。
+
+## 2026-12-06：共同正性生成与原锐费用
+
+[Yang 共同补全、全阶准确费用及 provenance 勘误](research/2026-12-06/yang-sharp-positivity/README.md)接入 Yang `b0390b1ebfe2f9da8f317a952aa422df48e43e4c`，合并 `6f89109` 与 `a2813c7` 两条完整同步历史。全 cut 共同正性扩张及全阶 `9/4` 最优完整临界补全已核准；原锐零外费用继承失败，真实中路已归约到二体纯度，带权 `Q3−R_N` 端点组合尚待共同支付。完整两端点／总行 Schur 身份进一步给出正常退款与端点方差的同一准确价格，保留同源交叉；未给 R_N 独立下界。
+
+一般 Yang、一般 CLR 未完成。Quantum Pascal 原定理、Felix Dongting Fei 与 Chenxi Shan 的归属、lean/ 目录的 29 个工程文件（含 21 个 .lean 源码）保持；没有新增 Lean 声明或构建主张。新说明仅记录三处旧 provenance 字段勘误，冻结文件保留原字节。
+
+## 2026-12-05：消去 Yang 真实费用与极值均值
+
+[完整来源、准确范围和核验](research/2026-12-05/yang-sharp-budget/README.md)。同步 Yang `64ddba3`：混合四格上下费用与实际中路接通，全部纯极值端点均值准确消去；融合范数直接接入 CLR 全粒子数二体全态界。平衡一体来源另有准确 Gram 及完整正常缺陷。三项精确入口和五篇证明保留分开的执行／独审记录。一般 Yang 的二体端点共同锐费用仍开放，本次不扩大参数范围或 Lean 声明。
+
+## 2026-12-05：接入完整相干转移块
+
+[矩阵完成、来源与准确范围](research/2026-12-05/yang-coherent-blocks/README.md)。同步 Yang `665fa70`：任意阶空穴交叉的绝对闭式、三个切割的完整四格 Schmidt／Schur 完成，以及九列有序中路的真实全谱与条件方差。596 个自由参数系数和 2,250 个复矩阵项已准确核验。原 Yang 三割共同锐费用仍待闭合；保留全部旧文件与归属，不新增参数或 Lean 声明。
+
+## 2026-12-05：接入全阶转移与任意包临界继承
+
+[解析身份、准确范围和来源](2026-12-05/yang-transfer/README.md)。同步 Yang `4b45553`：完整全阶目标谱与正 Newton 价格、任意复外形式的临界传递，以及平坦配对二形式的真正乘积中路。完整六列 Schur 余项与原锐常数递推比均有精确核验。一般 Yang 仍待三个切割的共同相干费用；本同步不新增参数覆盖或 Lean 声明，保留全部旧文件与贡献归属。
+
+## 2026-12-05：接入三源临界传递与原锐正权证书
+
+[准确生成、完整路径及适用条件](research/2026-12-05/yang-three-source/README.md)。合并 `46ef860` 与 `dba530` 的完整历史，接入Yang `89246d5`、CLR `b8e098d`。任意混合次数的完整PPT临界核、Cartan包与任意偶包传递已有解析证明；p8/d24的122项正权原锐证书和完整原始交叉经过独立重放。一般三切割的原锐系数匹配尚未完成。
+
+CLR最新全阶原始张量继承及N22、联合谱成果全部保留使用资格。Quantum Pascal现有定理和原作者归属不变；这次没有新增Lean声明或重跑Lean构建。
+
 ## 2026-12-06：同步完整非线性响应与预算
 
 [三仓固定提交与使用资格](research/2026-12-06/joint-compatibility/README.md)接入 CLR `daa0833` 和 Yang `cfdab64`。非线性全阶来源准确连接实际净删除响应，径向输出商与核内费用沿用同一共享预算；四项后续隔离核验通过。一般 CLR／Yang 仍缺足额原锐比较，本次没有新增 Lean 声明或构建主张，已有形式化文件保持。
@@ -111,3 +145,4 @@ Original code and Lean sources: [Apache-2.0](LICENSE). Preprint and accompanying
 ## Joint occupancy and common-source Fock constraints
 
 [Joint extremal rigidity](research/2026-12-05/yang-joint-rigidity/README.md) synchronizes coherent sums of occupancy spaces, exact common-source Fock resonances, and all-parameter boundaries for positive projection covers and isotropic Casimir traces. The original Yang bound is proved on the stated joint structural domains; the general conjecture remains open. This is a research interface and adds no Lean declaration or new build claim. The released quantum Pascal theorem and attribution to Felix Dongting Fei and Chenxi Shan are preserved.
+

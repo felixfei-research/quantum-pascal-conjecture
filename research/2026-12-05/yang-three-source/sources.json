@@ -1,0 +1,29 @@
+{
+  "schema": "yang-three-source-cross-repository-v1",
+  "date": "2026-12-05",
+  "yang_commit": "89246d55694f47d9a7d984ff91a260315f316be5",
+  "yang_tree": "4d317d5f8f52287d39f584bc5f7a8c253e8d8b71",
+  "yang_package_manifest": "32c7b8bc00f1877e8aebaacb33cebe3e3491f210",
+  "clr_parents": [
+    "9560480ca8d1630756aca636a62d01254a23cc64",
+    "c3b4d1abcac5af9410e3a56f1c893b40a2d2533d"
+  ],
+  "new_general_yang_proof": false,
+  "new_general_clr_proof": false,
+  "new_unrestricted_parameter_range": false,
+  "upstream_replay_blobs": {
+    "yang_joint": "4b96bdc1197359e8324c7414770370c732854da7",
+    "clr_n22": "16afb2de9e0024ebe3494fc39dddb095f707c98a",
+    "clr_spectral": "b47c442c5363c0ad3e61756d763b0b751817e318",
+    "clr_structural": "6a26f87b7b569cf2802b9acf8b1b289d44e4f1f5"
+  },
+  "blob_repository": "felixfei-research/yang-conjecture",
+  "all_source_attribution_retained": true,
+  "clr_commit": "b8e098ddcf1bad651b2dfe40d956cf6d62e72f25",
+  "quantum_pascal_parents": [
+    "46ef860c74132fcbe01a78673443922cf4a43a2f",
+    "dba530b56d68e8f8721d0b22d62b86da40bb3c72"
+  ],
+  "new_lean_declaration": false,
+  "lean_rebuilt": false
+}

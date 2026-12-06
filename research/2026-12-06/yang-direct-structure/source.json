@@ -1,0 +1,122 @@
+{
+  "date": "2026-12-06",
+  "repository": "felixfei-research/quantum-pascal-conjecture",
+  "first_parent": "4b94e2d310addbaa9b3217e439b0b4fb72094895",
+  "base_tree": "7ee819e4d0771b40848553842ee1498a1b49b469",
+  "additional_parents": [],
+  "yang": {
+    "repository": "felixfei-research/yang-conjecture",
+    "commit": "c1b2b774bdd42846f4347a05e3bcc4944e8ad1b7",
+    "url": "https://github.com/felixfei-research/yang-conjecture/tree/c1b2b774bdd42846f4347a05e3bcc4944e8ad1b7/2026-12-06/direct-structure",
+    "pr": "https://github.com/felixfei-research/yang-conjecture/pull/11",
+    "exact_replay_entries": 13,
+    "general_yang_proved": false,
+    "previous_commit": "ba66e60f7ea819e4f504c9d31174f7419272c84f",
+    "exact_replay_breakdown": {
+      "initial": 10,
+      "continuation": 3
+    },
+    "continuation_url": "https://github.com/felixfei-research/yang-conjecture/tree/c1b2b774bdd42846f4347a05e3bcc4944e8ad1b7/2026-12-06/direct-structure/joint-output",
+    "fixed_inverse_degree_source_negative_on_balanced_inputs": true
+  },
+  "verbatim_added_blobs": [
+    {
+      "path": "2026-12-05/yang-transfer/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8501a7eba2943c4e1eae44d0487162f63ef25094",
+      "source_commit": "038a710aae4aaba0a17b510399adbaed411b4e31"
+    },
+    {
+      "path": "2026-12-05/yang-transfer/source.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aca80c7d3bb40833aab0cc6ff8c3ad4715add9d0",
+      "source_commit": "038a710aae4aaba0a17b510399adbaed411b4e31"
+    },
+    {
+      "path": "research/2026-12-05/yang-coherent-blocks/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8b7750a30783e8d0ccce33e5693872f990326fd1",
+      "source_commit": "038a710aae4aaba0a17b510399adbaed411b4e31"
+    },
+    {
+      "path": "research/2026-12-05/yang-coherent-blocks/source.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8e52770bafd2a7f7fada76c91fc5ba03dcbb2c1c",
+      "source_commit": "038a710aae4aaba0a17b510399adbaed411b4e31"
+    },
+    {
+      "path": "research/2026-12-05/yang-sharp-budget/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "274f645e310a36ad2c3adcc8c61fded4ff5473f2",
+      "source_commit": "038a710aae4aaba0a17b510399adbaed411b4e31"
+    },
+    {
+      "path": "research/2026-12-05/yang-sharp-budget/source.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "072a32db4cd1554ac8649ce19da3707bb461318f",
+      "source_commit": "038a710aae4aaba0a17b510399adbaed411b4e31"
+    },
+    {
+      "path": "research/2026-12-05/yang-three-source/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d0007bafa6cc37869c957021236c3a606186f0c5",
+      "source_commit": "038a710aae4aaba0a17b510399adbaed411b4e31"
+    },
+    {
+      "path": "research/2026-12-05/yang-three-source/sources.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4e93d63634e11be12c1a9734d1212309dece90bd",
+      "source_commit": "038a710aae4aaba0a17b510399adbaed411b4e31"
+    },
+    {
+      "path": "research/2026-12-06/yang-sharp-positivity/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4e4e7a708eef943889de52c1393562e3d88fc027",
+      "source_commit": "038a710aae4aaba0a17b510399adbaed411b4e31"
+    },
+    {
+      "path": "research/2026-12-06/yang-sharp-positivity/source.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a66b4a367aeb4d48f87829d11ca74dbe09df8e65",
+      "source_commit": "038a710aae4aaba0a17b510399adbaed411b4e31"
+    },
+    {
+      "path": "research/2026-12-05/yang-normal-closure/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "990f76a21cc3ad18e200948518dfabe692d996d6",
+      "source_commit": "634b1e7ce0aee15165c06cbba780a15115b20e0a"
+    },
+    {
+      "path": "research/2026-12-05/yang-normal-closure/source.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8db4beab5615a330238515bd3141cc3deb46b76a",
+      "source_commit": "634b1e7ce0aee15165c06cbba780a15115b20e0a"
+    }
+  ],
+  "validation": {
+    "readme_sections_preserved": true,
+    "whole_repository_tests_run": false,
+    "lean_project_files_unchanged": 29,
+    "lean_sources_unchanged": 21,
+    "lean_build_run": false,
+    "new_lean_declarations": false
+  },
+  "initial_merge_commit": "4b94e2d310addbaa9b3217e439b0b4fb72094895",
+  "initial_merge_parents": [
+    "bdaa3bb0b65ced5eed525d4f8024db16a6379fcc",
+    "038a710aae4aaba0a17b510399adbaed411b4e31",
+    "634b1e7ce0aee15165c06cbba780a15115b20e0a"
+  ]
+}
