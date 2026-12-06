@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-05",
+  "parent": "bf09ce9cad6f6c0ec763897a17316eff6619a9a1",
+  "yang_commit": "665fa70ca2c8389717a30b2c7db6b8dd4ce72e5f",
+  "yang_manifest_blob": "ed57c13a2dff149442b72c6b5cd8a042a89e2a54",
+  "yang_manifest_sha256": "b4dde6e3f3c4c809efe2682657a88c0addf17042146eff6c603b5490f0033c72",
+  "general_yang_proved": false,
+  "new_parameter_coverage": false,
+  "new_lean_claims": false,
+  "scope": "Sync complete ordered and four-cell matrices; preserve all inherited files and attribution."
+}
