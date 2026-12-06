@@ -1,14 +1,22 @@
 # A machine-verified proof of the quantum Pascal conjecture via Euclidean descent
 
+## 2026-12-06：接续三仓研究接口
+
+[同步记录与本仓范围](research/2026-12-06/global-structure/README.md)合流直接结构 `b6f037e` 与文献 `3e5e12e`，更新 Yang／CLR 研究接口的固定来源。原谱核、正变换、原始继承链、证明和作者归属完整保留。
+
+本仓公开增量为同步说明与来源索引。一般 Yang 与一般 CLR 原目标仍未完成；Quantum Pascal 原定理范围保持，全部 Lean 源与工程文件按原 blob 核对。
+
+## 2026-12-06：实施文献方法与共同下降
+
+[完整证明、范围及精确复跑](research/2026-12-06/literature-structure/README.md)重建 Roos／CLL 热流、Matrix Trickle-Down、最新 Bochner 与 Lorentzian 方法，接续三仓共同来源及 Quantum Pascal 成果。已得到全阶 CAR 正平方身份、公共配对域热流—曲率精确同一、正交块曲率正分解，以及 Schur 后全部物理删除模式的等距桥；另证明所有轨道基的 Lorentzian 占据恰刻画 Slater。七个新入口独立目录复跑，未新增一般 Yang／CLR 的原锐参数覆盖。
+
+全部 131 个可见源分支及完整树已核对；本仓全部源头保留为合流父提交，已有数学文件保留主研究树版本，缺失历史路径按原 blob 补入，旧分歧版本及确切来源见同步记录。继承的大型验证包不计为本轮重新核验，Quantum Pascal 未新增 Lean 声明。
+
 ## 2026-12-06：Yang 直接结构与正积分继承
 
 同步 [Yang c1b2b77](https://github.com/felixfei-research/yang-conjecture/tree/c1b2b774bdd42846f4347a05e3bcc4944e8ad1b7/2026-12-06/direct-structure) 的共同 SL 归一、二次矩缺陷消元、联合质量流及共同截面质量正分解。一般 Yang 尚未完成；本仓保留共同因子、支撑对齐及严格下降条件，全部 29 个 Lean 工程文件维持原 blob。详见[同步说明](research/2026-12-06/yang-direct-structure/README.md)。接续最新三条并行历史，旧证明和全部新增节保留。
 
 后续[共同输出与继承边界](https://github.com/felixfei-research/yang-conjecture/tree/c1b2b774bdd42846f4347a05e3bcc4944e8ad1b7/2026-12-06/direct-structure/joint-output)已给出完整逐平面 Hodge 消元，并构造既定逆次数权伴随源的精确平衡负族。正系数与原始 CP 传递仍需保留同源交叉和真实乘法资格；不能自动支付完整奇输出。十三个 Yang 精确入口已隔离通过，一般原猜想仍未完成。
-
-## 2026-12-05：接入共同配对核与完整正常余项
-
-[准确来源、证明范围与审查](research/2026-12-05/yang-normal-closure/README.md)。同步 Yang fd31a8d：任意混合次数的二次均值交换子全部消去，共同二体正块保留六种删除分配的完整复交叉；共同界有核时已严格迫出同一平坦配对输入。未融合端点与完整正常 Hessian 的全算子合同给出准确相邻锐比及两余块的共同费用。一般 Yang 仍缺真正最大点的足额预算或共同零方向，不增加无结构参数覆盖或 Lean 声明。
 
 ## 2026-12-06：共同正性生成与原锐费用
 
@@ -34,6 +42,10 @@
 
 CLR最新全阶原始张量继承及N22、联合谱成果全部保留使用资格。Quantum Pascal现有定理和原作者归属不变；这次没有新增Lean声明或重跑Lean构建。
 
+## 2026-12-05：接入共同配对核与完整正常余项
+
+[准确来源、证明范围与审查](research/2026-12-05/yang-normal-closure/README.md)。同步 Yang fd31a8d：任意混合次数的二次均值交换子全部消去，共同二体正块保留六种删除分配的完整复交叉；共同界有核时已严格迫出同一平坦配对输入。未融合端点与完整正常 Hessian 的全算子合同给出准确相邻锐比及两余块的共同费用。一般 Yang 仍缺真正最大点的足额预算或共同零方向，不增加无结构参数覆盖或 Lean 声明。
+
 ## 2026-12-06：同步完整非线性响应与预算
 
 [三仓固定提交与使用资格](research/2026-12-06/joint-compatibility/README.md)接入 CLR `daa0833` 和 Yang `cfdab64`。非线性全阶来源准确连接实际净删除响应，径向输出商与核内费用沿用同一共享预算；四项后续隔离核验通过。一般 CLR／Yang 仍缺足额原锐比较，本次没有新增 Lean 声明或构建主张，已有形式化文件保持。
@@ -50,7 +62,6 @@ CLR最新全阶原始张量继承及N22、联合谱成果全部保留使用资�
 
 [同步说明与准确范围](research/2026-12-05/structural-inheritance/README.md)。
 
-
 ## 2026-12-05: Synchronize CLR spectral compensation
 
 [Sharp scope, exact Pascal inheritance, and source qualifications](research/2026-12-05/clr-joint-spectral-compensation/README.md). CLR now covers all orders through 22 particles or holes, while pure G13 states have a separate all-N result. New shared spectral credits and full-form Gaussian interfaces have exact proofs and raw-CAR checks. A complete N105 diagnostic still leaves a low-region gap; general CLR and Yang remain open. This update preserves the Quantum Pascal proof and attribution, with no new Lean declaration or build claim.
@@ -60,7 +71,6 @@ CLR最新全阶原始张量继承及N22、联合谱成果全部保留使用资�
 [Yang proofs, common-source qualifications, and exact replays](research/2026-12-05/yang-joint-generation/README.md). Two arbitrary complex two-forms admit a common unitary triangular flag, giving the original sharp Yang constant for three inputs in their common generated algebra, augmented by the induced flat form. A single tagged quadratic annihilation operator generates the complete all-order signed remainder; its color form is `2c_plus-c_minus-c_zero`.
 
 The same-source minimum-energy compression removes unnecessary full-space witness cost. Its exact twelve-orbital calibration agrees with the actual compressed Hessian and is not an additional universal sharp constraint. General Yang remains open. CLR is synchronized through `52dea348`, retaining all-order coverage for at most twenty particles or holes and the nonsharp N24 central bound `30/23`. The original quantum Pascal theorem, author attribution, Lean tree and release remain unchanged; this update adds no Lean declaration or build claim.
-
 
 ## 2026-12-05: Synchronize signed Yang compensation and N20 CLR
 
@@ -79,7 +89,6 @@ The CLR source is fixed at `86a5f62`, covering all reduction orders through twen
 ## 2026-12-05: Synchronize universal two-body CLR
 
 [New sharp bounds, exact verification, and common-source interfaces](research/2026-12-05/clr-sharp-closure/README.md). CLR now has the original two-body bound for every particle number and every one-body dimension, and all reduction orders through seventeen particles or holes. The new central proof uses an independent bootstrap followed by the complete joint Hessian; all eleven rational matrix certificates passed two different exact assemblies. General all-order CLR and general Yang remain open. This research update preserves the quantum Pascal release and its author attribution, with no new Lean declaration or build claim.
-
 
 ## 2026-12-05: Synchronize the fixed-degree RDM generator
 
